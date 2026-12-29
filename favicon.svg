@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ora">
+  <rect width="64" height="64" rx="14" fill="#1e3a5f"/>
+  <path d="M32 10v44M20 24h24" stroke="#d4b483" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#d4b483" stroke-width="1.5" opacity=".55"/>
+</svg>
