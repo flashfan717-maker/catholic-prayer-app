@@ -1,0 +1,167 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Katholisches Gebet",
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "settings": "Einstellungen",
+    "primaryNav": "Hauptnavigation",
+    "navHome": "Start",
+    "navPrayers": "Gebete",
+    "navRosary": "Rosenkranz",
+    "navChaplet": "Barmherzigkeit",
+    "navFavorites": "Favoriten",
+    "homeTitle": "Mit ruhigem Herzen beten",
+    "homeLede": "Überlieferte katholische Gebete, der Rosenkranz und der Barmherzigkeitsrosenkranz — in der Sprache Ihrer Wahl.",
+    "prayRosary": "Rosenkranz beten",
+    "browsePrayers": "Gebete ansehen",
+    "today": "Heute",
+    "todayMystery": "Die Kirche betet heute traditionell diese Geheimnisse.",
+    "startTodaysRosary": "Heutigen Rosenkranz beginnen",
+    "basicPrayers": "Grundgebete",
+    "seeAll": "Alle anzeigen",
+    "prayerLibrary": "Gebetsbibliothek",
+    "prayerLibraryLede": "Suchen, Favoriten speichern und in Ihrer Sprache beten.",
+    "searchPlaceholder": "Gebete suchen",
+    "categories": "Kategorien",
+    "allCategories": "Alle",
+    "noResults": "Keine Gebete entsprechen dieser Suche.",
+    "prayerMissing": "Dieses Gebet wurde nicht gefunden.",
+    "backToLibrary": "Zurück zur Bibliothek",
+    "addFavorite": "Zu Favoriten hinzufügen",
+    "removeFavorite": "Aus Favoriten entfernen",
+    "fallbackNote": "Dieses Gebet wird auf Englisch angezeigt, weil für die gewählte Sprache noch kein kirchlich gebräuchlicher Text hinterlegt ist.",
+    "favorites": "Favoriten",
+    "favoritesLede": "Gebete, die Sie zum schnellen Wiederfinden gespeichert haben.",
+    "favoritesEmpty": "Noch keine Favoriten. Öffnen Sie ein Gebet und tippen Sie auf den Stern.",
+    "settingsLede": "Sprache, Schriftgröße und Erscheinungsbild bleiben auf diesem Gerät.",
+    "textSize": "Schriftgröße",
+    "appearance": "Erscheinungsbild",
+    "theme": { "light": "Hell", "dark": "Dunkel", "system": "System" },
+    "rosaryTitle": "Heiliger Rosenkranz",
+    "rosaryLede": "Wählen Sie die Geheimnisse und gehen Sie Perle für Perle weiter. Die Geheimnisse des Tages werden vorgeschlagen.",
+    "chapletTitle": "Barmherzigkeitsrosenkranz",
+    "chapletLede": "Beten Sie den Barmherzigkeitsrosenkranz auf den Perlen des Rosenkranzes, Schritt für Schritt.",
+    "suggestedToday": "Vorgeschlagen für {day}",
+    "chooseMysteries": "Geheimnisse",
+    "stepOf": "Schritt {current} von {total}",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "finish": "Beenden"
+  },
+  "categories": {
+    "basic": "Grundgebete",
+    "marian": "Mariengebete",
+    "daily": "Tägliche Gebete",
+    "night": "Nachtgebet"
+  },
+  "weekdays": ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
+  "guides": {
+    "signOfTheCross": "Kreuzzeichen",
+    "apostlesCreed": "Apostolisches Glaubensbekenntnis",
+    "ourFather": "Vaterunser",
+    "hailMary": "Gegrüßet seist du, Maria",
+    "hailMaryFaith": "Gegrüßet seist du, Maria — um den Glauben",
+    "hailMaryHope": "Gegrüßet seist du, Maria — um die Hoffnung",
+    "hailMaryCharity": "Gegrüßet seist du, Maria — um die Liebe",
+    "gloryBe": "Ehre sei dem Vater",
+    "announceMystery": "Das Geheimnis ankündigen",
+    "decadeMystery": "{n}. Geheimnis",
+    "fruit": "Frucht des Geheimnisses",
+    "fatima": "Fatimagebet",
+    "hailHolyQueen": "Sei gegrüßt, o Königin",
+    "rosaryClosing": "Rosenkranzgebet",
+    "rosaryClosingText": "V. Bitte für uns, o heilige Gottesmutter.\nR. Auf dass wir würdig werden der Verheißungen Christi.\n\nLasset uns beten. O Gott, dein eingeborener Sohn hat uns durch sein Leben, seinen Tod und seine Auferstehung die Schätze des ewigen Lebens erworben; gewähre uns, so bitten wir, dass wir diese Geheimnisse des heiligen Rosenkranzes der seligen Jungfrau Maria betrachten, nachahmen, was sie enthalten, und erlangen, was sie verheißen. Durch Christus, unseren Herrn. Amen.",
+    "eternalFather": "Ewiger Vater",
+    "sorrowfulPassion": "Um seines schmerzhaften Leidens willen",
+    "holyGod": "Heiliger Gott",
+    "chapletClosing": "Schlussgebet",
+    "decade": "Gesetz {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Ewiger Vater, ich opfere dir auf den Leib und das Blut, die Seele und die Gottheit deines über alles geliebten Sohnes, unseres Herrn Jesus Christus, zur Sühne für unsere Sünden und die Sünden der ganzen Welt.",
+    "sorrowfulPassion": "Um seines schmerzhaften Leidens willen habe Erbarmen mit uns und mit der ganzen Welt.",
+    "holyGod": "Heiliger Gott, heiliger starker Gott, heiliger unsterblicher Gott, habe Erbarmen mit uns und mit der ganzen Welt.",
+    "closing": "Ewiger Gott, in dem die Barmherzigkeit unendlich und der Schatz des Erbarmens unerschöpflich ist, sieh gütig auf uns und vermehre in uns deine Barmherzigkeit, damit wir in schweren Zeiten nicht verzagen und nicht mutlos werden, sondern uns mit großem Vertrauen deinem heiligen Willen unterwerfen, der die Liebe und die Barmherzigkeit selbst ist. Amen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Freudenreiche Geheimnisse",
+      "0": { "name": "Die Verkündigung des Herrn", "fruit": "Demut" },
+      "1": { "name": "Der Besuch Mariens bei Elisabeth", "fruit": "Nächstenliebe" },
+      "2": { "name": "Die Geburt Jesu", "fruit": "Armut im Geiste" },
+      "3": { "name": "Die Darstellung Jesu im Tempel", "fruit": "Gehorsam" },
+      "4": { "name": "Die Wiederfindung Jesu im Tempel", "fruit": "Freude, Jesus zu finden" }
+    },
+    "luminous": {
+      "name": "Lichtreiche Geheimnisse",
+      "0": { "name": "Die Taufe Jesu im Jordan", "fruit": "Offenheit für den Heiligen Geist" },
+      "1": { "name": "Die Hochzeit zu Kana", "fruit": "Durch Maria zu Jesus" },
+      "2": { "name": "Die Verkündigung des Reiches Gottes", "fruit": "Umkehr und Vertrauen auf Gott" },
+      "3": { "name": "Die Verklärung Jesu", "fruit": "Verlangen nach Heiligkeit" },
+      "4": { "name": "Die Einsetzung der Eucharistie", "fruit": "Anbetung" }
+    },
+    "sorrowful": {
+      "name": "Schmerzhafte Geheimnisse",
+      "0": { "name": "Das Todesangstgebet Jesu", "fruit": "Reue" },
+      "1": { "name": "Die Geißelung Jesu", "fruit": "Reinheit" },
+      "2": { "name": "Die Dornenkrönung Jesu", "fruit": "Sittlicher Mut" },
+      "3": { "name": "Jesus trägt das Kreuz", "fruit": "Geduld" },
+      "4": { "name": "Die Kreuzigung und der Tod Jesu", "fruit": "Ausdauer" }
+    },
+    "glorious": {
+      "name": "Glorreiche Geheimnisse",
+      "0": { "name": "Die Auferstehung Jesu", "fruit": "Glaube" },
+      "1": { "name": "Die Himmelfahrt Jesu", "fruit": "Hoffnung" },
+      "2": { "name": "Die Sendung des Heiligen Geistes", "fruit": "Liebe zu Gott" },
+      "3": { "name": "Die Aufnahme Mariens in den Himmel", "fruit": "Gnade eines guten Todes" },
+      "4": { "name": "Die Krönung Mariens", "fruit": "Vertrauen auf Mariens Fürsprache" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Kreuzzeichen",
+      "text": "Im Namen des Vaters und des Sohnes und des Heiligen Geistes. Amen."
+    },
+    "our-father": {
+      "title": "Vaterunser",
+      "text": "Vater unser im Himmel,\ngeheiligt werde dein Name.\nDein Reich komme.\nDein Wille geschehe, wie im Himmel so auf Erden.\nUnser tägliches Brot gib uns heute.\nUnd vergib uns unsere Schuld,\nwie auch wir vergeben unsern Schuldigern.\nUnd führe uns nicht in Versuchung,\nsondern erlöse uns von dem Bösen. Amen."
+    },
+    "hail-mary": {
+      "title": "Gegrüßet seist du, Maria",
+      "text": "Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir.\nDu bist gebenedeit unter den Frauen,\nund gebenedeit ist die Frucht deines Leibes, Jesus.\nHeilige Maria, Mutter Gottes,\nbitte für uns Sünder\njetzt und in der Stunde unseres Todes. Amen."
+    },
+    "glory-be": {
+      "title": "Ehre sei dem Vater",
+      "text": "Ehre sei dem Vater und dem Sohn und dem Heiligen Geist,\nwie im Anfang, so auch jetzt und alle Zeit\nund in Ewigkeit. Amen."
+    },
+    "apostles-creed": {
+      "title": "Apostolisches Glaubensbekenntnis",
+      "text": "Ich glaube an Gott, den Vater, den Allmächtigen, den Schöpfer des Himmels und der Erde, und an Jesus Christus, seinen eingeborenen Sohn, unsern Herrn, empfangen durch den Heiligen Geist, geboren von der Jungfrau Maria, gelitten unter Pontius Pilatus, gekreuzigt, gestorben und begraben, hinabgestiegen in das Reich des Todes, am dritten Tage auferstanden von den Toten, aufgefahren in den Himmel; er sitzt zur Rechten Gottes, des allmächtigen Vaters; von dort wird er kommen, zu richten die Lebenden und die Toten.\n\nIch glaube an den Heiligen Geist, die heilige katholische Kirche, Gemeinschaft der Heiligen, Vergebung der Sünden, Auferstehung der Toten und das ewige Leben. Amen."
+    },
+    "nicene-creed": {
+      "title": "Großes Glaubensbekenntnis",
+      "text": "Ich glaube an den einen Gott, den Vater, den Allmächtigen, der alles geschaffen hat, Himmel und Erde, die sichtbare und die unsichtbare Welt.\n\nUnd an den einen Herrn Jesus Christus, Gottes eingeborenen Sohn, aus dem Vater geboren vor aller Zeit: Gott von Gott, Licht vom Licht, wahrer Gott vom wahren Gott, gezeugt, nicht geschaffen, eines Wesens mit dem Vater; durch ihn ist alles geschaffen. Für uns Menschen und zu unserem Heil ist er vom Himmel gekommen, hat Fleisch angenommen durch den Heiligen Geist von der Jungfrau Maria und ist Mensch geworden. Er wurde für uns gekreuzigt unter Pontius Pilatus, hat gelitten und ist begraben worden, ist am dritten Tage auferstanden nach der Schrift und aufgefahren in den Himmel. Er sitzt zur Rechten des Vaters und wird wiederkommen in Herrlichkeit, zu richten die Lebenden und die Toten; seiner Herrschaft wird kein Ende sein.\n\nIch glaube an den Heiligen Geist, der Herr ist und lebendig macht, der aus dem Vater und dem Sohn hervorgeht, der mit dem Vater und dem Sohn angebetet und verherrlicht wird, der gesprochen hat durch die Propheten, und die eine, heilige, katholische und apostolische Kirche. Ich bekenne die eine Taufe zur Vergebung der Sünden. Ich erwarte die Auferstehung der Toten und das Leben der kommenden Welt. Amen."
+    },
+    "hail-holy-queen": {
+      "title": "Sei gegrüßt, o Königin",
+      "text": "Sei gegrüßt, o Königin, Mutter der Barmherzigkeit, unser Leben, unsere Wonne und unsere Hoffnung, sei gegrüßt. Zu dir rufen wir verbannte Kinder Evas; zu dir seufzen wir trauernd und weinend in diesem Tal der Tränen. Wohlan denn, unsere Fürsprecherin, wende deine barmherzigen Augen uns zu, und nach diesem Elend zeige uns Jesus, die gebenedeite Frucht deines Leibes. O gütige, o milde, o süße Jungfrau Maria."
+    },
+    "fatima": {
+      "title": "Fatimagebet",
+      "text": "O mein Jesus, verzeih uns unsere Sünden, bewahre uns vor dem Feuer der Hölle, führe alle Seelen in den Himmel, besonders jene, die deiner Barmherzigkeit am meisten bedürfen. Amen."
+    },
+    "guardian-angel": {
+      "title": "Schutzengelgebet",
+      "text": "Heiliger Schutzengel mein,\nlass mich dir empfohlen sein.\nIn allen Nöten steh mir bei\nund halte mich von Sünde frei.\nAn diesem Tag, ich bitte dich,\nbeschütze, leite und bewahre mich. Amen."
+    },
+    "saint-michael": {
+      "title": "Gebet zum heiligen Erzengel Michael",
+      "text": "Heiliger Erzengel Michael, verteidige uns im Kampfe; gegen die Bosheit und die Nachstellungen des bösen Feindes sei unser Schutz. Gott gebiete ihm, so bitten wir flehentlich. Du aber, Fürst der himmlischen Heerscharen, stoße den Satan und die anderen bösen Geister, die zum Verderben der Seelen die Welt durchziehen, durch die Kraft Gottes in die Hölle. Amen."
+    },
+    "eternal-rest": {
+      "title": "Herr, gib ihnen die ewige Ruhe",
+      "text": "Herr, gib ihnen die ewige Ruhe, und das ewige Licht leuchte ihnen. Lass sie ruhen in Frieden. Amen."
+    }
+  }
+}

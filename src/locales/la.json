@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Oratio catholica",
+    "skip": "Ad contentum transi",
+    "language": "Lingua",
+    "settings": "Optiones",
+    "primaryNav": "Praecipua",
+    "navHome": "Initium",
+    "navPrayers": "Orationes",
+    "navRosary": "Rosarium",
+    "navChaplet": "Corona",
+    "navFavorites": "Dilecta",
+    "homeTitle": "Ora corde quieto",
+    "homeLede": "Orationes catholicae traditionales, Rosarium et Corona Divinae Misericordiae — lingua quam elegeris.",
+    "prayRosary": "Rosarium recitare",
+    "browsePrayers": "Orationes inspicere",
+    "today": "Hodie",
+    "todayMystery": "Ecclesia haec mysteria hodie traditione recitat.",
+    "startTodaysRosary": "Rosarium hodiernum incipe",
+    "basicPrayers": "Orationes communes",
+    "seeAll": "Omnia videre",
+    "prayerLibrary": "Thesaurus orationum",
+    "prayerLibraryLede": "Quaere, dilecta serva, et lingua tua ora.",
+    "searchPlaceholder": "Orationes quaerere",
+    "categories": "Genera",
+    "allCategories": "Omnia",
+    "noResults": "Nulla oratio huic inquisitioni respondet.",
+    "prayerMissing": "Haec oratio inventa non est.",
+    "backToLibrary": "Ad thesaurum redi",
+    "addFavorite": "Inter dilecta adde",
+    "removeFavorite": "E dilectis tolle",
+    "fallbackNote": "Haec oratio Anglice ostenditur, quia textus Ecclesiae in lingua electa nondum adest.",
+    "favorites": "Dilecta",
+    "favoritesLede": "Orationes quas servasti ut cito redeas.",
+    "favoritesEmpty": "Nondum dilecta. Orationem aperi et stellam tange.",
+    "settingsLede": "Lingua, magnitudo litterarum et species in hoc instrumento manent.",
+    "textSize": "Magnitudo litterarum",
+    "appearance": "Species",
+    "theme": { "light": "Clara", "dark": "Obscura", "system": "Systematis" },
+    "rosaryTitle": "Sanctissimum Rosarium",
+    "rosaryLede": "Mysteria elige, deinde globulum post globulum procede. Mysteria diei proponuntur.",
+    "chapletTitle": "Corona Divinae Misericordiae",
+    "chapletLede": "Coronam in globulis rosarii recita, gradatim.",
+    "suggestedToday": "Propositum pro {day}",
+    "chooseMysteries": "Mysteria",
+    "stepOf": "Gradus {current} ex {total}",
+    "previous": "Prior",
+    "next": "Sequens",
+    "finish": "Finire"
+  },
+  "categories": {
+    "basic": "Orationes communes",
+    "marian": "Orationes Marianae",
+    "daily": "Orationes quotidianae",
+    "night": "Oratio nocturna"
+  },
+  "weekdays": ["Dominica", "feria secunda", "feria tertia", "feria quarta", "feria quinta", "feria sexta", "sabbatum"],
+  "guides": {
+    "signOfTheCross": "Signum Crucis",
+    "apostlesCreed": "Symbolum Apostolorum",
+    "ourFather": "Pater noster",
+    "hailMary": "Ave Maria",
+    "hailMaryFaith": "Ave Maria — pro fide",
+    "hailMaryHope": "Ave Maria — pro spe",
+    "hailMaryCharity": "Ave Maria — pro caritate",
+    "gloryBe": "Gloria Patri",
+    "announceMystery": "Mysterium nuntiare",
+    "decadeMystery": "Mysterium {n}",
+    "fruit": "Fructus mysterii",
+    "fatima": "Oratio Fatimensis",
+    "hailHolyQueen": "Salve, Regina",
+    "rosaryClosing": "Oratio Rosarii",
+    "rosaryClosingText": "V. Ora pro nobis, sancta Dei Genetrix.\nR. Ut digni efficiamur promissionibus Christi.\n\nOremus. Deus, cuius Unigenitus per vitam, mortem et resurrectionem suam nobis salutis aeternae praemia comparavit: concede, quaesumus; ut haec mysteria sacratissimo beatae Mariae Virginis Rosario recolentes, et imitemur quod continent, et quod promittunt assequamur. Per eundem Christum Dominum nostrum. Amen.",
+    "eternalFather": "Pater aeterne",
+    "sorrowfulPassion": "Propter eius dolorosam Passionem",
+    "holyGod": "Sanctus Deus",
+    "chapletClosing": "Oratio finalis",
+    "decade": "Decas {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiatione pro peccatis nostris et totius mundi.",
+    "sorrowfulPassion": "Propter eius dolorosam Passionem, miserere nobis et totius mundi.",
+    "holyGod": "Sanctus Deus, Sanctus Fortis, Sanctus Immortalis, miserere nobis et totius mundi.",
+    "closing": "Deus aeterne, in quo misericordia infinita est et thesaurus compassionis inexhaustus, respice nos benigne et auge in nobis misericordiam tuam, ut in momentis difficilibus non desperemus nec animo deficiamus, sed magna cum fiducia nos subiciamus sanctae voluntati tuae, quae est ipse Amor et ipsa Misericordia. Amen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Mysteria gaudiosa",
+      "0": { "name": "Annuntiatio", "fruit": "Humilitas" },
+      "1": { "name": "Visitatio", "fruit": "Caritas proximi" },
+      "2": { "name": "Nativitas", "fruit": "Paupertas spiritus" },
+      "3": { "name": "Praesentatio in templo", "fruit": "Oboedientia" },
+      "4": { "name": "Inventio Iesu in templo", "fruit": "Gaudium Iesum inveniendi" }
+    },
+    "luminous": {
+      "name": "Mysteria luminosa",
+      "0": { "name": "Baptisma Iesu in Iordane", "fruit": "Apertio Spiritui Sancto" },
+      "1": { "name": "Nuptiae in Cana", "fruit": "Ad Iesum per Mariam" },
+      "2": { "name": "Annuntiatio Regni Dei", "fruit": "Conversio et fiducia in Deum" },
+      "3": { "name": "Transfiguratio", "fruit": "Desiderium sanctitatis" },
+      "4": { "name": "Institutio Eucharistiae", "fruit": "Adoratio" }
+    },
+    "sorrowful": {
+      "name": "Mysteria dolorosa",
+      "0": { "name": "Agonia Iesu in horto", "fruit": "Contritio" },
+      "1": { "name": "Flagellatio", "fruit": "Castitas" },
+      "2": { "name": "Coronatio spinis", "fruit": "Fortitudo moralis" },
+      "3": { "name": "Baiulatio crucis", "fruit": "Patientia" },
+      "4": { "name": "Crucifixio et mors Iesu", "fruit": "Perseverantia" }
+    },
+    "glorious": {
+      "name": "Mysteria gloriosa",
+      "0": { "name": "Resurrectio", "fruit": "Fides" },
+      "1": { "name": "Ascensio", "fruit": "Spes" },
+      "2": { "name": "Descensus Spiritus Sancti", "fruit": "Amor Dei" },
+      "3": { "name": "Assumptio Mariae", "fruit": "Gratia bonae mortis" },
+      "4": { "name": "Coronatio Mariae", "fruit": "Fiducia in intercessione Mariae" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Signum Crucis",
+      "text": "In nomine Patris, et Filii, et Spiritus Sancti. Amen."
+    },
+    "our-father": {
+      "title": "Pater noster",
+      "text": "Pater noster, qui es in caelis:\nsanctificetur nomen tuum;\nadveniat regnum tuum;\nfiat voluntas tua, sicut in caelo et in terra.\nPanem nostrum cotidianum da nobis hodie;\net dimitte nobis debita nostra,\nsicut et nos dimittimus debitoribus nostris;\net ne nos inducas in tentationem;\nsed libera nos a malo. Amen."
+    },
+    "hail-mary": {
+      "title": "Ave Maria",
+      "text": "Ave Maria, gratia plena, Dominus tecum.\nBenedicta tu in mulieribus,\net benedictus fructus ventris tui, Iesus.\nSancta Maria, Mater Dei,\nora pro nobis peccatoribus,\nnunc et in hora mortis nostrae. Amen."
+    },
+    "glory-be": {
+      "title": "Gloria Patri",
+      "text": "Gloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper,\net in saecula saeculorum. Amen."
+    },
+    "apostles-creed": {
+      "title": "Symbolum Apostolorum",
+      "text": "Credo in Deum Patrem omnipotentem, Creatorem caeli et terrae. Et in Iesum Christum, Filium eius unicum, Dominum nostrum, qui conceptus est de Spiritu Sancto, natus ex Maria Virgine, passus sub Pontio Pilato, crucifixus, mortuus, et sepultus, descendit ad inferos, tertia die resurrexit a mortuis, ascendit ad caelos, sedet ad dexteram Dei Patris omnipotentis, inde venturus est iudicare vivos et mortuos.\n\nCredo in Spiritum Sanctum, sanctam Ecclesiam catholicam, sanctorum communionem, remissionem peccatorum, carnis resurrectionem, vitam aeternam. Amen."
+    },
+    "nicene-creed": {
+      "title": "Symbolum Nicaenum-Constantinopolitanum",
+      "text": "Credo in unum Deum, Patrem omnipotentem, factorem caeli et terrae, visibilium omnium et invisibilium.\n\nEt in unum Dominum Iesum Christum, Filium Dei unigenitum, et ex Patre natum ante omnia saecula. Deum de Deo, lumen de lumine, Deum verum de Deo vero, genitum, non factum, consubstantialem Patri: per quem omnia facta sunt. Qui propter nos homines et propter nostram salutem descendit de caelis. Et incarnatus est de Spiritu Sancto ex Maria Virgine, et homo factus est. Crucifixus etiam pro nobis sub Pontio Pilato; passus et sepultus est, et resurrexit tertia die, secundum Scripturas, et ascendit in caelum, sedet ad dexteram Patris. Et iterum venturus est cum gloria, iudicare vivos et mortuos, cuius regni non erit finis.\n\nEt in Spiritum Sanctum, Dominum et vivificantem: qui ex Patre Filioque procedit. Qui cum Patre et Filio simul adoratur et conglorificatur: qui locutus est per prophetas.\n\nEt unam, sanctam, catholicam et apostolicam Ecclesiam. Confiteor unum baptisma in remissionem peccatorum. Et exspecto resurrectionem mortuorum, et vitam venturi saeculi. Amen."
+    },
+    "hail-holy-queen": {
+      "title": "Salve, Regina",
+      "text": "Salve, Regina, mater misericordiae; vita, dulcedo et spes nostra, salve. Ad te clamamus, exsules filii Hevae. Ad te suspiramus, gementes et flentes in hac lacrimarum valle. Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte. Et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens, o pia, o dulcis Virgo Maria."
+    },
+    "memorare": {
+      "title": "Memorare",
+      "text": "Memorare, o piissima Virgo Maria, non esse auditum a saeculo, quemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia, esse derelictum.\n\nEgo tali animatus confidentia, ad te, Virgo Virginum, Mater, curro, ad te venio, coram te gemens peccator assisto.\n\nNoli, Mater Verbi, verba mea despicere; sed audi propitia et exaudi. Amen."
+    },
+    "angelus": {
+      "title": "Angelus Domini",
+      "text": "V. Angelus Domini nuntiavit Mariae,\nR. Et concepit de Spiritu Sancto.\nAve Maria…\n\nV. Ecce ancilla Domini,\nR. Fiat mihi secundum verbum tuum.\nAve Maria…\n\nV. Et Verbum caro factum est,\nR. Et habitavit in nobis.\nAve Maria…\n\nV. Ora pro nobis, sancta Dei Genetrix,\nR. Ut digni efficiamur promissionibus Christi.\n\nOremus. Gratiam tuam, quaesumus, Domine, mentibus nostris infunde; ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus, per passionem eius et crucem, ad resurrectionis gloriam perducamur. Per eundem Christum Dominum nostrum. Amen."
+    },
+    "regina-caeli": {
+      "title": "Regina caeli",
+      "text": "Regina caeli, laetare, alleluia.\nQuia quem meruisti portare, alleluia.\nResurrexit, sicut dixit, alleluia.\nOra pro nobis Deum, alleluia.\n\nV. Gaude et laetare, Virgo Maria, alleluia.\nR. Quia surrexit Dominus vere, alleluia.\n\nOremus. Deus, qui per resurrectionem Filii tui Domini nostri Iesu Christi mundum laetificare dignatus es, praesta, quaesumus, ut per eius Genetricem Virginem Mariam perpetuae capiamus gaudia vitae. Per Christum Dominum nostrum. Amen."
+    },
+    "magnificat": {
+      "title": "Magnificat",
+      "text": "Magnificat anima mea Dominum,\net exsultavit spiritus meus in Deo salvatore meo,\nquia respexit humilitatem ancillae suae.\nEcce enim ex hoc beatam me dicent omnes generationes,\nquia fecit mihi magna, qui potens est, et sanctum nomen eius,\net misericordia eius in progenies et progenies timentibus eum.\n\nFecit potentiam in brachio suo,\ndispersit superbos mente cordis sui;\ndeposuit potentes de sede et exaltavit humiles;\nesurientes implevit bonis et divites dimisit inanes.\n\nSuscepit Israel puerum suum, recordatus misericordiae,\nsicut locutus est ad patres nostros,\nAbraham et semini eius in saecula.\n\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper,\net in saecula saeculorum. Amen."
+    },
+    "fatima": {
+      "title": "Oratio Fatimensis",
+      "text": "Domine Iesu, dimitte nobis debita nostra, salva nos ab igne inferiori, perduc in caelum omnes animas, praesertim eas quae misericordiae tuae maxime indigent."
+    },
+    "guardian-angel": {
+      "title": "Angele Dei",
+      "text": "Angele Dei, qui custos es mei,\nme tibi commissum pietate superna,\nillumina, custodi, rege et guberna. Amen."
+    },
+    "saint-michael": {
+      "title": "Oratio ad Sanctum Michaelem",
+      "text": "Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias diaboli esto praesidium. Imperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute in infernum detrude. Amen."
+    },
+    "night-prayer": {
+      "title": "Oratio nocturna",
+      "text": "Visita, quaesumus, Domine, habitationem istam, et omnes insidias inimici ab ea longe repelle: angeli tui sancti habitent in ea, qui nos in pace custodiant; et benedictio tua sit super nos semper. Per Christum Dominum nostrum. Amen.\n\nIn manus tuas, Domine, commendo spiritum meum. Redemisti me, Domine, Deus veritatis."
+    },
+    "eternal-rest": {
+      "title": "Requiem aeternam",
+      "text": "Requiem aeternam dona eis, Domine, et lux perpetua luceat eis. Requiescant in pace. Amen."
+    }
+  }
+}

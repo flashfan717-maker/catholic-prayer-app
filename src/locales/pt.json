@@ -1,0 +1,159 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Oração católica",
+    "skip": "Saltar para o conteúdo",
+    "language": "Idioma",
+    "settings": "Definições",
+    "primaryNav": "Principal",
+    "navHome": "Início",
+    "navPrayers": "Orações",
+    "navRosary": "Terço",
+    "navChaplet": "Terço da Misericórdia",
+    "navFavorites": "Favoritos",
+    "homeTitle": "Rezar com o coração em paz",
+    "homeLede": "Orações católicas tradicionais, o Terço e o Terço da Divina Misericórdia — no idioma que escolher.",
+    "prayRosary": "Rezar o Terço",
+    "browsePrayers": "Ver orações",
+    "today": "Hoje",
+    "todayMystery": "A Igreja reza tradicionalmente estes mistérios hoje.",
+    "startTodaysRosary": "Começar o Terço de hoje",
+    "basicPrayers": "Orações básicas",
+    "seeAll": "Ver tudo",
+    "prayerLibrary": "Biblioteca de orações",
+    "prayerLibraryLede": "Pesquise, guarde favoritos e reze no seu idioma.",
+    "searchPlaceholder": "Pesquisar orações",
+    "categories": "Categorias",
+    "allCategories": "Todas",
+    "noResults": "Nenhuma oração corresponde a essa pesquisa.",
+    "prayerMissing": "Essa oração não foi encontrada.",
+    "backToLibrary": "Voltar à biblioteca",
+    "addFavorite": "Adicionar aos favoritos",
+    "removeFavorite": "Remover dos favoritos",
+    "fallbackNote": "Esta oração é mostrada em inglês porque ainda não há um texto aprovado pela Igreja no idioma escolhido.",
+    "favorites": "Favoritos",
+    "favoritesLede": "Orações que guardou para voltar a elas.",
+    "favoritesEmpty": "Ainda não há favoritos. Abra uma oração e toque na estrela.",
+    "settingsLede": "O idioma, o tamanho do texto e a aparência ficam neste dispositivo.",
+    "textSize": "Tamanho do texto",
+    "appearance": "Aparência",
+    "theme": { "light": "Claro", "dark": "Escuro", "system": "Sistema" },
+    "rosaryTitle": "Santo Terço",
+    "rosaryLede": "Escolha os mistérios e avance conta a conta. Os mistérios do dia são sugeridos.",
+    "chapletTitle": "Terço da Divina Misericórdia",
+    "chapletLede": "Reze o terço da misericórdia nas contas do rosário, um passo de cada vez.",
+    "suggestedToday": "Sugerido para {day}",
+    "chooseMysteries": "Mistérios",
+    "stepOf": "Passo {current} de {total}",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "finish": "Concluir"
+  },
+  "categories": {
+    "basic": "Orações básicas",
+    "marian": "Orações marianas",
+    "daily": "Orações diárias",
+    "night": "Oração da noite"
+  },
+  "weekdays": ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"],
+  "guides": {
+    "signOfTheCross": "Sinal da Cruz",
+    "apostlesCreed": "Creio em Deus Pai",
+    "ourFather": "Pai Nosso",
+    "hailMary": "Ave Maria",
+    "hailMaryFaith": "Ave Maria — pela fé",
+    "hailMaryHope": "Ave Maria — pela esperança",
+    "hailMaryCharity": "Ave Maria — pela caridade",
+    "gloryBe": "Glória ao Pai",
+    "announceMystery": "Anunciar o mistério",
+    "decadeMystery": "{n}.º mistério",
+    "fruit": "Fruto do mistério",
+    "fatima": "Oração de Fátima",
+    "hailHolyQueen": "Salve Rainha",
+    "rosaryClosing": "Oração do Terço",
+    "rosaryClosingText": "V. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo.\n\nOremos. Ó Deus, cujo Filho Unigénito, pela sua vida, morte e ressurreição, nos alcançou o prémio da vida eterna, concedei-nos, Vos pedimos, que, meditando estes mistérios do santíssimo Terço da bem-aventurada Virgem Maria, imitemos o que eles contêm e alcancemos o que prometem. Por Cristo, nosso Senhor. Ámen.",
+    "eternalFather": "Pai eterno",
+    "sorrowfulPassion": "Pela sua dolorosa Paixão",
+    "holyGod": "Deus Santo",
+    "chapletClosing": "Oração final",
+    "decade": "Dezena {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Pai eterno, eu Vos ofereço o Corpo e o Sangue, a Alma e a Divindade de Vosso diletíssimo Filho, nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
+    "sorrowfulPassion": "Pela sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
+    "holyGod": "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
+    "closing": "Deus eterno, em quem a misericórdia é infinita e o tesouro de compaixão inesgotável, olhai para nós com bondade e aumentai em nós a vossa misericórdia, para que nos momentos difíceis não nos desesperemos nem desanimemos, mas, com grande confiança, nos submetamos à vossa santa vontade, que é o próprio Amor e a própria Misericórdia. Ámen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Mistérios gozosos",
+      "0": { "name": "A Anunciação", "fruit": "A humildade" },
+      "1": { "name": "A Visitação", "fruit": "O amor ao próximo" },
+      "2": { "name": "O Nascimento de Jesus", "fruit": "A pobreza de espírito" },
+      "3": { "name": "A Apresentação no Templo", "fruit": "A obediência" },
+      "4": { "name": "A perda e o encontro de Jesus no Templo", "fruit": "A alegria de encontrar Jesus" }
+    },
+    "luminous": {
+      "name": "Mistérios luminosos",
+      "0": { "name": "O Batismo de Jesus no Jordão", "fruit": "A abertura ao Espírito Santo" },
+      "1": { "name": "As bodas de Caná", "fruit": "A Jesus por Maria" },
+      "2": { "name": "O anúncio do Reino de Deus", "fruit": "A conversão e a confiança em Deus" },
+      "3": { "name": "A Transfiguração", "fruit": "O desejo de santidade" },
+      "4": { "name": "A instituição da Eucaristia", "fruit": "A adoração" }
+    },
+    "sorrowful": {
+      "name": "Mistérios dolorosos",
+      "0": { "name": "A agonia de Jesus no Horto", "fruit": "A contrição" },
+      "1": { "name": "A flagelação", "fruit": "A pureza" },
+      "2": { "name": "A coroação de espinhos", "fruit": "A coragem moral" },
+      "3": { "name": "Jesus a caminho do Calvário", "fruit": "A paciência" },
+      "4": { "name": "A crucifixão e morte de Jesus", "fruit": "A perseverança" }
+    },
+    "glorious": {
+      "name": "Mistérios gloriosos",
+      "0": { "name": "A Ressurreição", "fruit": "A fé" },
+      "1": { "name": "A Ascensão", "fruit": "A esperança" },
+      "2": { "name": "A vinda do Espírito Santo", "fruit": "O amor de Deus" },
+      "3": { "name": "A Assunção de Maria", "fruit": "A graça de uma boa morte" },
+      "4": { "name": "A coroação de Maria", "fruit": "A confiança na intercessão de Maria" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Sinal da Cruz",
+      "text": "Em nome do Pai, e do Filho, e do Espírito Santo. Ámen."
+    },
+    "our-father": {
+      "title": "Pai Nosso",
+      "text": "Pai nosso, que estais nos céus,\nsantificado seja o vosso nome;\nvenha a nós o vosso reino;\nseja feita a vossa vontade, assim na terra como no céu.\nO pão nosso de cada dia nos dai hoje;\nperdoai-nos as nossas ofensas,\nassim como nós perdoamos a quem nos tem ofendido;\ne não nos deixeis cair em tentação,\nmas livrai-nos do mal. Ámen."
+    },
+    "hail-mary": {
+      "title": "Ave Maria",
+      "text": "Ave Maria, cheia de graça, o Senhor é convosco;\nbendita sois vós entre as mulheres,\ne bendito é o fruto do vosso ventre, Jesus.\nSanta Maria, Mãe de Deus,\nrogai por nós, pecadores,\nagora e na hora da nossa morte. Ámen."
+    },
+    "glory-be": {
+      "title": "Glória ao Pai",
+      "text": "Glória ao Pai, e ao Filho, e ao Espírito Santo.\nComo era no princípio, agora e sempre. Ámen."
+    },
+    "apostles-creed": {
+      "title": "Creio em Deus Pai",
+      "text": "Creio em Deus, Pai todo-poderoso, Criador do céu e da terra; e em Jesus Cristo, seu único Filho, nosso Senhor, que foi concebido pelo poder do Espírito Santo, nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus; está sentado à direita de Deus Pai todo-poderoso, de onde há de vir a julgar os vivos e os mortos.\n\nCreio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Ámen."
+    },
+    "hail-holy-queen": {
+      "title": "Salve Rainha",
+      "text": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva; a vós suspiramos, gemendo e chorando neste vale de lágrimas. Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei; e depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre. Ó clemente, ó piedosa, ó doce Virgem Maria!\n\nV. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo."
+    },
+    "fatima": {
+      "title": "Oração de Fátima",
+      "text": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o Céu, principalmente as que mais precisarem da vossa misericórdia."
+    },
+    "guardian-angel": {
+      "title": "Santo Anjo do Senhor",
+      "text": "Santo Anjo do Senhor, meu zeloso guardador,\nse a ti me confiou a piedade divina,\nsempre me rege, me guarda, me governa e me ilumina. Ámen."
+    },
+    "eternal-rest": {
+      "title": "Oração pelos defuntos",
+      "text": "Dai-lhes, Senhor, o eterno descanso, e brilhe para eles a luz perpétua. Descansem em paz. Ámen."
+    }
+  }
+}

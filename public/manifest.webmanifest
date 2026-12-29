@@ -1,0 +1,18 @@
+{
+  "name": "Ora — Catholic Prayer",
+  "short_name": "Ora",
+  "description": "Traditional Catholic prayers, the Rosary, and the Chaplet of Divine Mercy, in many languages.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#1e3a5f",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

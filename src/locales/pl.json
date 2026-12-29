@@ -1,0 +1,159 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Modlitwa katolicka",
+    "skip": "Przejdź do treści",
+    "language": "Język",
+    "settings": "Ustawienia",
+    "primaryNav": "Główne",
+    "navHome": "Start",
+    "navPrayers": "Modlitwy",
+    "navRosary": "Różaniec",
+    "navChaplet": "Koronka",
+    "navFavorites": "Ulubione",
+    "homeTitle": "Módl się w pokoju serca",
+    "homeLede": "Tradycyjne modlitwy katolickie, Różaniec i Koronka do Bożego Miłosierdzia — w wybranym języku.",
+    "prayRosary": "Odmów Różaniec",
+    "browsePrayers": "Przeglądaj modlitwy",
+    "today": "Dziś",
+    "todayMystery": "Kościół tradycyjnie odmawia dziś te tajemnice.",
+    "startTodaysRosary": "Rozpocznij dzisiejszy Różaniec",
+    "basicPrayers": "Modlitwy podstawowe",
+    "seeAll": "Zobacz wszystkie",
+    "prayerLibrary": "Biblioteka modlitw",
+    "prayerLibraryLede": "Szukaj, zapisuj ulubione i módl się w swoim języku.",
+    "searchPlaceholder": "Szukaj modlitw",
+    "categories": "Kategorie",
+    "allCategories": "Wszystkie",
+    "noResults": "Żadna modlitwa nie pasuje do tego wyszukiwania.",
+    "prayerMissing": "Nie znaleziono tej modlitwy.",
+    "backToLibrary": "Wróć do biblioteki",
+    "addFavorite": "Dodaj do ulubionych",
+    "removeFavorite": "Usuń z ulubionych",
+    "fallbackNote": "Ta modlitwa jest wyświetlana po angielsku, ponieważ nie dołączono jeszcze tekstu przyjętego w Kościele w wybranym języku.",
+    "favorites": "Ulubione",
+    "favoritesLede": "Modlitwy zapisane, by szybko do nich wrócić.",
+    "favoritesEmpty": "Brak ulubionych. Otwórz modlitwę i dotknij gwiazdki.",
+    "settingsLede": "Język, rozmiar tekstu i wygląd pozostają na tym urządzeniu.",
+    "textSize": "Rozmiar tekstu",
+    "appearance": "Wygląd",
+    "theme": { "light": "Jasny", "dark": "Ciemny", "system": "Systemowy" },
+    "rosaryTitle": "Różaniec święty",
+    "rosaryLede": "Wybierz tajemnice i przechodź paciorek po paciorku. Tajemnice dnia są podpowiadane.",
+    "chapletTitle": "Koronka do Bożego Miłosierdzia",
+    "chapletLede": "Odmawiaj koronkę na paciorkach różańca, krok po kroku.",
+    "suggestedToday": "Proponowane na {day}",
+    "chooseMysteries": "Tajemnice",
+    "stepOf": "Krok {current} z {total}",
+    "previous": "Wstecz",
+    "next": "Dalej",
+    "finish": "Zakończ"
+  },
+  "categories": {
+    "basic": "Modlitwy podstawowe",
+    "marian": "Modlitwy maryjne",
+    "daily": "Modlitwy codzienne",
+    "night": "Modlitwa wieczorna"
+  },
+  "weekdays": ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"],
+  "guides": {
+    "signOfTheCross": "Znak krzyża",
+    "apostlesCreed": "Skład Apostolski",
+    "ourFather": "Ojcze nasz",
+    "hailMary": "Zdrowaś Maryjo",
+    "hailMaryFaith": "Zdrowaś Maryjo — o wiarę",
+    "hailMaryHope": "Zdrowaś Maryjo — o nadzieję",
+    "hailMaryCharity": "Zdrowaś Maryjo — o miłość",
+    "gloryBe": "Chwała Ojcu",
+    "announceMystery": "Zapowiedź tajemnicy",
+    "decadeMystery": "{n}. tajemnica",
+    "fruit": "Owoc tajemnicy",
+    "fatima": "Modlitwa fatimska",
+    "hailHolyQueen": "Witaj, Królowo",
+    "rosaryClosing": "Modlitwa różańcowa",
+    "rosaryClosingText": "K. Módl się za nami, święta Boża Rodzicielko.\nW. Abyśmy się stali godnymi obietnic Chrystusowych.\n\nMódlmy się. Boże, Twój Jednorodzony Syn przez swoje życie, śmierć i zmartwychwstanie wysłużył nam nagrodę życia wiecznego, spraw, prosimy, abyśmy rozważając te tajemnice w Różańcu Najświętszej Maryi Panny, naśladowali to, co one zawierają, i otrzymali to, co obiecują. Przez Chrystusa, Pana naszego. Amen.",
+    "eternalFather": "Ojcze Przedwieczny",
+    "sorrowfulPassion": "Dla Jego bolesnej męki",
+    "holyGod": "Święty Boże",
+    "chapletClosing": "Modlitwa końcowa",
+    "decade": "Dziesiątek {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Ojcze Przedwieczny, ofiaruję Ci Ciało i Krew, Duszę i Bóstwo najmilszego Syna Twojego, a Pana naszego Jezusa Chrystusa, na przebłaganie za grzechy nasze i całego świata.",
+    "sorrowfulPassion": "Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata.",
+    "holyGod": "Święty Boże, Święty Mocny, Święty Nieśmiertelny, zmiłuj się nad nami i nad całym światem.",
+    "closing": "Boże wiekuisty, w którym miłosierdzie jest nieskończone, a skarby litości nieprzebrane, wejrzyj na nas łaskawie i pomnóż w nas miłosierdzie Twoje, byśmy w chwilach ciężkich nie rozpaczali ani nie upadali na duchu, ale z wielką ufnością poddali się woli Twojej świętej, która jest samą Miłością i Miłosierdziem. Amen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Tajemnice radosne",
+      "0": { "name": "Zwiastowanie Najświętszej Maryi Pannie", "fruit": "Pokora" },
+      "1": { "name": "Nawiedzenie świętej Elżbiety", "fruit": "Miłość bliźniego" },
+      "2": { "name": "Narodzenie Pana Jezusa", "fruit": "Ubóstwo ducha" },
+      "3": { "name": "Ofiarowanie Pana Jezusa w świątyni", "fruit": "Posłuszeństwo" },
+      "4": { "name": "Odnalezienie Pana Jezusa w świątyni", "fruit": "Radość z odnalezienia Jezusa" }
+    },
+    "luminous": {
+      "name": "Tajemnice światła",
+      "0": { "name": "Chrzest Pana Jezusa w Jordanie", "fruit": "Otwartość na Ducha Świętego" },
+      "1": { "name": "Objawienie siebie na weselu w Kanie", "fruit": "Do Jezusa przez Maryję" },
+      "2": { "name": "Głoszenie królestwa Bożego i wzywanie do nawrócenia", "fruit": "Nawrócenie i ufność Bogu" },
+      "3": { "name": "Przemienienie na górze Tabor", "fruit": "Pragnienie świętości" },
+      "4": { "name": "Ustanowienie Eucharystii", "fruit": "Adoracja" }
+    },
+    "sorrowful": {
+      "name": "Tajemnice bolesne",
+      "0": { "name": "Modlitwa Pana Jezusa w Ogrójcu", "fruit": "Żal za grzechy" },
+      "1": { "name": "Biczowanie Pana Jezusa", "fruit": "Czystość" },
+      "2": { "name": "Cierniem ukoronowanie", "fruit": "Odwaga moralna" },
+      "3": { "name": "Droga krzyżowa", "fruit": "Cierpliwość" },
+      "4": { "name": "Ukrzyżowanie i śmierć Pana Jezusa", "fruit": "Wytrwałość" }
+    },
+    "glorious": {
+      "name": "Tajemnice chwalebne",
+      "0": { "name": "Zmartwychwstanie Pana Jezusa", "fruit": "Wiara" },
+      "1": { "name": "Wniebowstąpienie", "fruit": "Nadzieja" },
+      "2": { "name": "Zesłanie Ducha Świętego", "fruit": "Miłość Boga" },
+      "3": { "name": "Wniebowzięcie Najświętszej Maryi Panny", "fruit": "Łaska dobrej śmierci" },
+      "4": { "name": "Ukoronowanie Maryi na Królową nieba i ziemi", "fruit": "Ufność w orędownictwo Maryi" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Znak krzyża",
+      "text": "W imię Ojca i Syna, i Ducha Świętego. Amen."
+    },
+    "our-father": {
+      "title": "Ojcze nasz",
+      "text": "Ojcze nasz, któryś jest w niebie,\nświęć się imię Twoje;\nprzyjdź królestwo Twoje;\nbądź wola Twoja jako w niebie, tak i na ziemi.\nChleba naszego powszedniego daj nam dzisiaj;\ni odpuść nam nasze winy,\njako i my odpuszczamy naszym winowajcom;\ni nie wódź nas na pokuszenie,\nale nas zbaw ode złego. Amen."
+    },
+    "hail-mary": {
+      "title": "Zdrowaś Maryjo",
+      "text": "Zdrowaś Maryjo, łaski pełna, Pan z Tobą.\nBłogosławionaś Ty między niewiastami\ni błogosławiony owoc żywota Twojego, Jezus.\nŚwięta Maryjo, Matko Boża,\nmódl się za nami grzesznymi,\nteraz i w godzinę śmierci naszej. Amen."
+    },
+    "glory-be": {
+      "title": "Chwała Ojcu",
+      "text": "Chwała Ojcu i Synowi, i Duchowi Świętemu.\nJak była na początku, teraz i zawsze,\ni na wieki wieków. Amen."
+    },
+    "apostles-creed": {
+      "title": "Skład Apostolski",
+      "text": "Wierzę w Boga, Ojca wszechmogącego, Stworzyciela nieba i ziemi. I w Jezusa Chrystusa, Syna Jego jedynego, Pana naszego, który się począł z Ducha Świętego, narodził się z Maryi Panny, umęczon pod Ponckim Piłatem, ukrzyżowan, umarł i pogrzebion; zstąpił do piekieł; trzeciego dnia zmartwychwstał; wstąpił na niebiosa; siedzi po prawicy Boga Ojca wszechmogącego; stamtąd przyjdzie sądzić żywych i umarłych.\n\nWierzę w Ducha Świętego, święty Kościół powszechny, świętych obcowanie, grzechów odpuszczenie, ciała zmartwychwstanie, żywot wieczny. Amen."
+    },
+    "hail-holy-queen": {
+      "title": "Witaj, Królowo",
+      "text": "Witaj, Królowo, Matko miłosierdzia, życie, słodyczy i nadziejo nasza, witaj! Do Ciebie wołamy wygnańcy, synowie Ewy; do Ciebie wzdychamy, jęcząc i płacząc na tym łez padole. Przeto, Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć, a Jezusa, błogosławiony owoc żywota Twojego, po tym wygnaniu nam okaż. O łaskawa, o litościwa, o słodka Panno Maryjo!"
+    },
+    "fatima": {
+      "title": "Modlitwa fatimska",
+      "text": "O mój Jezu, przebacz nam nasze grzechy, zachowaj nas od ognia piekielnego, zaprowadź wszystkie dusze do nieba i dopomóż szczególnie tym, którzy najbardziej potrzebują Twojego miłosierdzia."
+    },
+    "guardian-angel": {
+      "title": "Aniele Boży",
+      "text": "Aniele Boży, Stróżu mój,\nty zawsze przy mnie stój.\nRano, wieczór, we dnie, w nocy\nbądź mi zawsze ku pomocy.\nStrzeż duszy, ciała mego\ni zaprowadź mnie do żywota wiecznego. Amen."
+    },
+    "eternal-rest": {
+      "title": "Wieczny odpoczynek",
+      "text": "Wieczny odpoczynek racz im dać, Panie, a światłość wiekuista niechaj im świeci. Niech odpoczywają w pokoju wiecznym. Amen."
+    }
+  }
+}

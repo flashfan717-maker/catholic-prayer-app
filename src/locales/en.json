@@ -1,0 +1,219 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Catholic Prayer",
+    "skip": "Skip to content",
+    "language": "Language",
+    "settings": "Settings",
+    "primaryNav": "Primary",
+    "navHome": "Home",
+    "navPrayers": "Prayers",
+    "navRosary": "Rosary",
+    "navChaplet": "Chaplet",
+    "navFavorites": "Favorites",
+    "homeTitle": "Pray with a quiet heart",
+    "homeLede": "Traditional Catholic prayers, the Rosary, and the Chaplet of Divine Mercy — in the language you choose.",
+    "prayRosary": "Pray the Rosary",
+    "browsePrayers": "Browse prayers",
+    "today": "Today",
+    "todayMystery": "The Church traditionally prays these mysteries today.",
+    "startTodaysRosary": "Begin today’s Rosary",
+    "basicPrayers": "Basic prayers",
+    "seeAll": "See all",
+    "prayerLibrary": "Prayer library",
+    "prayerLibraryLede": "Search, save favorites, and pray in your language.",
+    "searchPlaceholder": "Search prayers",
+    "categories": "Categories",
+    "allCategories": "All",
+    "noResults": "No prayers match that search.",
+    "prayerMissing": "That prayer could not be found.",
+    "backToLibrary": "Back to the library",
+    "addFavorite": "Add to favorites",
+    "removeFavorite": "Remove from favorites",
+    "fallbackNote": "This prayer is shown in English because a Church-approved text is not yet included for the selected language.",
+    "favorites": "Favorites",
+    "favoritesLede": "Prayers you have saved for quick return.",
+    "favoritesEmpty": "No favorites yet. Open a prayer and tap the star.",
+    "settingsLede": "Language, text size, and appearance stay on this device.",
+    "textSize": "Text size",
+    "appearance": "Appearance",
+    "theme": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "rosaryTitle": "Holy Rosary",
+    "rosaryLede": "Choose the mysteries, then step through each bead. Today’s mysteries are suggested for you.",
+    "chapletTitle": "Chaplet of Divine Mercy",
+    "chapletLede": "Pray the chaplet on ordinary rosary beads, one step at a time.",
+    "suggestedToday": "Suggested for {day}",
+    "chooseMysteries": "Mysteries",
+    "stepOf": "Step {current} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "finish": "Finish"
+  },
+  "categories": {
+    "basic": "Basic prayers",
+    "marian": "Marian prayers",
+    "daily": "Daily prayers",
+    "night": "Night prayer"
+  },
+  "weekdays": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  "guides": {
+    "signOfTheCross": "Sign of the Cross",
+    "apostlesCreed": "Apostles’ Creed",
+    "ourFather": "Our Father",
+    "hailMary": "Hail Mary",
+    "hailMaryFaith": "Hail Mary — for faith",
+    "hailMaryHope": "Hail Mary — for hope",
+    "hailMaryCharity": "Hail Mary — for charity",
+    "gloryBe": "Glory Be",
+    "announceMystery": "Announce the mystery",
+    "decadeMystery": "The {n} mystery",
+    "fruit": "Fruit of the mystery",
+    "fatima": "Fatima Prayer",
+    "hailHolyQueen": "Hail, Holy Queen",
+    "rosaryClosing": "Rosary prayer",
+    "rosaryClosingText": "V. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\n\nLet us pray. O God, whose only-begotten Son, by his life, death, and resurrection, has purchased for us the rewards of eternal life; grant, we beseech thee, that meditating on these mysteries of the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise. Through the same Christ our Lord. Amen.",
+    "eternalFather": "Eternal Father",
+    "sorrowfulPassion": "For the sake of His sorrowful Passion",
+    "holyGod": "Holy God",
+    "chapletClosing": "Closing prayer",
+    "decade": "Decade {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Eternal Father, I offer you the Body and Blood, soul and divinity of your dearly beloved Son, our Lord Jesus Christ, in atonement for our sins and those of the whole world.",
+    "sorrowfulPassion": "For the sake of his sorrowful Passion, have mercy on us and on the whole world.",
+    "holyGod": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on the whole world.",
+    "closing": "Eternal God, in whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase your mercy in us, that in difficult moments we might not despair nor become despondent, but with great confidence submit ourselves to your holy will, which is Love and Mercy itself. Amen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Joyful Mysteries",
+      "0": { "name": "The Annunciation", "fruit": "Humility" },
+      "1": { "name": "The Visitation", "fruit": "Love of neighbor" },
+      "2": { "name": "The Nativity", "fruit": "Poverty of spirit" },
+      "3": { "name": "The Presentation", "fruit": "Obedience" },
+      "4": { "name": "The Finding in the Temple", "fruit": "Joy in finding Jesus" }
+    },
+    "luminous": {
+      "name": "Luminous Mysteries",
+      "0": { "name": "The Baptism of Jesus", "fruit": "Openness to the Holy Spirit" },
+      "1": { "name": "The Wedding at Cana", "fruit": "To Jesus through Mary" },
+      "2": { "name": "The Proclamation of the Kingdom", "fruit": "Repentance and trust in God" },
+      "3": { "name": "The Transfiguration", "fruit": "Desire for holiness" },
+      "4": { "name": "The Institution of the Eucharist", "fruit": "Adoration" }
+    },
+    "sorrowful": {
+      "name": "Sorrowful Mysteries",
+      "0": { "name": "The Agony in the Garden", "fruit": "Contrition" },
+      "1": { "name": "The Scourging at the Pillar", "fruit": "Purity" },
+      "2": { "name": "The Crowning with Thorns", "fruit": "Moral courage" },
+      "3": { "name": "The Carrying of the Cross", "fruit": "Patience" },
+      "4": { "name": "The Crucifixion", "fruit": "Perseverance" }
+    },
+    "glorious": {
+      "name": "Glorious Mysteries",
+      "0": { "name": "The Resurrection", "fruit": "Faith" },
+      "1": { "name": "The Ascension", "fruit": "Hope" },
+      "2": { "name": "The Descent of the Holy Spirit", "fruit": "Love of God" },
+      "3": { "name": "The Assumption", "fruit": "Grace of a happy death" },
+      "4": { "name": "The Coronation of Mary", "fruit": "Trust in Mary’s intercession" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Sign of the Cross",
+      "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    },
+    "our-father": {
+      "title": "Our Father",
+      "text": "Our Father, who art in heaven,\nhallowed be thy name;\nthy kingdom come;\nthy will be done on earth as it is in heaven.\nGive us this day our daily bread;\nand forgive us our trespasses\nas we forgive those who trespass against us;\nand lead us not into temptation,\nbut deliver us from evil. Amen."
+    },
+    "hail-mary": {
+      "title": "Hail Mary",
+      "text": "Hail Mary, full of grace, the Lord is with thee;\nblessed art thou among women,\nand blessed is the fruit of thy womb, Jesus.\nHoly Mary, Mother of God,\npray for us sinners,\nnow and at the hour of our death. Amen."
+    },
+    "glory-be": {
+      "title": "Glory Be",
+      "text": "Glory be to the Father, and to the Son, and to the Holy Spirit;\nas it was in the beginning, is now, and ever shall be,\nworld without end. Amen."
+    },
+    "apostles-creed": {
+      "title": "Apostles’ Creed",
+      "text": "I believe in God, the Father almighty, Creator of heaven and earth, and in Jesus Christ, his only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died and was buried; he descended into hell; on the third day he rose again from the dead; he ascended into heaven, and is seated at the right hand of God the Father almighty; from there he will come to judge the living and the dead.\n\nI believe in the Holy Spirit, the holy catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen."
+    },
+    "nicene-creed": {
+      "title": "Nicene Creed",
+      "text": "I believe in one God, the Father almighty, maker of heaven and earth, of all things visible and invisible.\n\nI believe in one Lord Jesus Christ, the Only Begotten Son of God, born of the Father before all ages. God from God, Light from Light, true God from true God, begotten, not made, consubstantial with the Father; through him all things were made. For us men and for our salvation he came down from heaven, and by the Holy Spirit was incarnate of the Virgin Mary, and became man. For our sake he was crucified under Pontius Pilate, he suffered death and was buried, and rose again on the third day in accordance with the Scriptures. He ascended into heaven and is seated at the right hand of the Father. He will come again in glory to judge the living and the dead and his kingdom will have no end.\n\nI believe in the Holy Spirit, the Lord, the giver of life, who proceeds from the Father and the Son, who with the Father and the Son is adored and glorified, who has spoken through the prophets.\n\nI believe in one, holy, catholic and apostolic Church. I confess one Baptism for the forgiveness of sins and I look forward to the resurrection of the dead and the life of the world to come. Amen."
+    },
+    "hail-holy-queen": {
+      "title": "Hail, Holy Queen",
+      "text": "Hail, holy Queen, mother of mercy, our life, our sweetness, and our hope. To you we cry, poor banished children of Eve; to you we send up our sighs, mourning and weeping in this valley of tears. Turn, then, most gracious advocate, your eyes of mercy toward us; and after this, our exile, show unto us the blessed fruit of your womb, Jesus. O clement, O loving, O sweet Virgin Mary.\n\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ."
+    },
+    "memorare": {
+      "title": "Memorare",
+      "text": "Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thy intercession, was left unaided.\n\nInspired by this confidence I fly unto thee, O Virgin of virgins, my Mother.\n\nTo thee do I come, before thee I stand, sinful and sorrowful.\n\nO Mother of the Word Incarnate, despise not my petitions, but in thy mercy hear and answer me. Amen."
+    },
+    "angelus": {
+      "title": "The Angelus",
+      "text": "V. The Angel of the Lord declared unto Mary,\nR. And she conceived of the Holy Spirit.\nHail Mary…\n\nV. Behold the handmaid of the Lord,\nR. Be it done unto me according to your Word.\nHail Mary…\n\nV. And the Word was made flesh,\nR. And dwelt among us.\nHail Mary…\n\nV. Pray for us, O holy Mother of God,\nR. That we may be made worthy of the promises of Christ.\n\nLet us pray. Pour forth, we beseech you, O Lord, your grace into our hearts: that we, to whom the Incarnation of Christ your Son was made known by the message of an Angel, may by his Passion and Cross be brought to the glory of his Resurrection. Through the same Christ our Lord. Amen."
+    },
+    "regina-caeli": {
+      "title": "Regina Caeli",
+      "text": "Queen of Heaven, rejoice, alleluia.\nFor He whom you did merit to bear, alleluia.\nHas risen, as He said, alleluia.\nPray for us to God, alleluia.\n\nV. Rejoice and be glad, O Virgin Mary, alleluia.\nR. For the Lord has truly risen, alleluia.\n\nLet us pray. O God, who gave joy to the world through the resurrection of Thy Son, our Lord Jesus Christ, grant we beseech Thee, that through the intercession of the Virgin Mary, His Mother, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+    },
+    "magnificat": {
+      "title": "Magnificat",
+      "text": "My soul proclaims the greatness of the Lord,\nmy spirit rejoices in God my Savior,\nfor he has looked with favor on his lowly servant.\n\nFrom this day all generations will call me blessed:\nthe Almighty has done great things for me,\nand holy is his Name.\n\nHe has mercy on those who fear him\nin every generation.\nHe has shown the strength of his arm,\nhe has scattered the proud in their conceit.\n\nHe has cast down the mighty from their thrones,\nand has lifted up the lowly.\nHe has filled the hungry with good things,\nand the rich he has sent away empty.\n\nHe has come to the help of his servant Israel\nfor he has remembered his promise of mercy,\nthe promise he made to our fathers,\nto Abraham and his children for ever.\n\nGlory be to the Father, and to the Son, and to the Holy Spirit;\nas it was in the beginning, is now, and ever shall be,\nworld without end. Amen."
+    },
+    "fatima": {
+      "title": "Fatima Prayer",
+      "text": "O my Jesus, forgive us our sins, save us from the fires of hell; lead all souls to Heaven, especially those who have most need of your mercy. Amen."
+    },
+    "morning-offering": {
+      "title": "Morning Offering",
+      "text": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys, and sufferings of this day for all the intentions of your Sacred Heart in union with the Holy Sacrifice of the Mass throughout the world, for the salvation of souls, the reparation of sins, the reunion of all Christians, and in particular for the intentions of the Holy Father this month. Amen."
+    },
+    "guardian-angel": {
+      "title": "Prayer to Your Guardian Angel",
+      "text": "Angel of God, my guardian dear,\nto whom God’s love commits me here,\never this day be at my side,\nto light and guard, to rule and guide. Amen."
+    },
+    "grace-before-meals": {
+      "title": "Grace before Meals",
+      "text": "Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty, through Christ our Lord. Amen."
+    },
+    "grace-after-meals": {
+      "title": "Grace after Meals",
+      "text": "We give thee thanks, almighty God, for all thy benefits, who livest and reignest, world without end. Amen.\n\nMay the souls of the faithful departed, through the mercy of God, rest in peace. Amen."
+    },
+    "act-of-contrition": {
+      "title": "Act of Contrition",
+      "text": "O my God, I am heartily sorry for having offended you, and I detest all my sins because of your just punishments, but most of all because they offend you, my God, who are all good and deserving of all my love. I firmly resolve, with the help of your grace, to sin no more and to avoid the near occasions of sin. Amen."
+    },
+    "act-of-faith": {
+      "title": "Act of Faith",
+      "text": "O my God, I firmly believe that you are one God in three divine Persons, Father, Son, and Holy Spirit. I believe that your divine Son became man and died for our sins and that he will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches because you have revealed them who are eternal truth and wisdom, who can neither deceive nor be deceived. In this faith I intend to live and die. Amen."
+    },
+    "act-of-hope": {
+      "title": "Act of Hope",
+      "text": "O Lord God, I hope by your grace for the pardon of all my sins and after life here to gain eternal happiness because you have promised it who are infinitely powerful, faithful, kind, and merciful. In this hope I intend to live and die. Amen."
+    },
+    "act-of-love": {
+      "title": "Act of Love",
+      "text": "O Lord God, I love you above all things and I love my neighbor for your sake because you are the highest, infinite and perfect good, worthy of all my love. In this love I intend to live and die. Amen."
+    },
+    "saint-michael": {
+      "title": "Prayer to Saint Michael",
+      "text": "Saint Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray; and do thou, O Prince of the heavenly host, by the power of God, cast into hell Satan and all the evil spirits who prowl about the world seeking the ruin of souls. Amen."
+    },
+    "night-prayer": {
+      "title": "Night Prayer",
+      "text": "Visit, we beseech thee, O Lord, this dwelling, and drive far from it all snares of the enemy; let thy holy angels dwell herein to preserve us in peace; and let thy blessing be upon us for ever. Through Christ our Lord. Amen.\n\nInto thy hands, O Lord, I commend my spirit. Thou hast redeemed me, O Lord, God of truth."
+    },
+    "eternal-rest": {
+      "title": "Eternal Rest",
+      "text": "Eternal rest grant unto them, O Lord, and let perpetual light shine upon them. May they rest in peace. Amen."
+    }
+  }
+}
