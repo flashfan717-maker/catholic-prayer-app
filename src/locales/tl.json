@@ -1,0 +1,132 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Dasal Katoliko",
+    "skip": "Lumaktaw sa nilalaman",
+    "language": "Wika",
+    "settings": "Mga setting",
+    "primaryNav": "Pangunahin",
+    "navHome": "Tahanan",
+    "navPrayers": "Mga dasal",
+    "navRosary": "Rosaryo",
+    "navChaplet": "Koronilya",
+    "navFavorites": "Paborito",
+    "homeTitle": "Manalangin nang may payapang puso",
+    "homeLede": "Mga tradisyonal na dasal Katoliko, ang Rosaryo, at ang Koronilya ng Banal na Awa — sa wikang pipiliin mo.",
+    "prayRosary": "Magdasal ng Rosaryo",
+    "browsePrayers": "Tingnan ang mga dasal",
+    "today": "Ngayon",
+    "todayMystery": "Tradisyonal na dinadasal ng Simbahan ang mga misteryong ito ngayon.",
+    "startTodaysRosary": "Simulan ang Rosaryo ngayong araw",
+    "basicPrayers": "Mga pangunahing dasal",
+    "seeAll": "Tingnan lahat",
+    "prayerLibrary": "Aklatan ng mga dasal",
+    "prayerLibraryLede": "Maghanap, mag-save ng paborito, at manalangin sa iyong wika.",
+    "searchPlaceholder": "Maghanap ng dasal",
+    "categories": "Mga kategorya",
+    "allCategories": "Lahat",
+    "noResults": "Walang dasal na tumugma sa paghahanap.",
+    "prayerMissing": "Hindi natagpuan ang dasal na iyon.",
+    "backToLibrary": "Bumalik sa aklatan",
+    "addFavorite": "Idagdag sa paborito",
+    "removeFavorite": "Alisin sa paborito",
+    "fallbackNote": "Ipinapakita ang dasal na ito sa Ingles dahil wala pang tekstong ginagamit ng Simbahan sa napiling wika.",
+    "favorites": "Paborito",
+    "favoritesLede": "Mga dasal na iyong na-save upang madaling balikan.",
+    "favoritesEmpty": "Wala pang paborito. Buksan ang isang dasal at pindutin ang bituin.",
+    "settingsLede": "Nananatili sa device na ito ang wika, laki ng teksto, at hitsura.",
+    "textSize": "Laki ng teksto",
+    "appearance": "Hitsura",
+    "theme": { "light": "Maliwanag", "dark": "Madilim", "system": "Sistema" },
+    "rosaryTitle": "Banal na Rosaryo",
+    "rosaryLede": "Piliin ang mga misteryo, pagkatapos ay sundan ang bawat butil. Iminumungkahi ang mga misteryo ng araw.",
+    "chapletTitle": "Koronilya ng Banal na Awa",
+    "chapletLede": "Dasalin ang koronilya sa mga butil ng rosaryo, isang hakbang sa bawat pagkakataon.",
+    "suggestedToday": "Iminumungkahi para sa {day}",
+    "chooseMysteries": "Mga misteryo",
+    "stepOf": "Hakbang {current} ng {total}",
+    "previous": "Nakaraan",
+    "next": "Susunod",
+    "finish": "Tapusin"
+  },
+  "categories": {
+    "basic": "Mga pangunahing dasal",
+    "marian": "Mga dasal kay Maria",
+    "daily": "Mga araw-araw na dasal",
+    "night": "Dasal sa gabi"
+  },
+  "weekdays": ["Linggo", "Lunes", "Martes", "Miyerkules", "Huwebes", "Biyernes", "Sabado"],
+  "guides": {
+    "signOfTheCross": "Tanda ng Krus",
+    "apostlesCreed": "Sumasampalataya",
+    "ourFather": "Ama Namin",
+    "hailMary": "Aba Ginoong Maria",
+    "hailMaryFaith": "Aba Ginoong Maria — para sa pananampalataya",
+    "hailMaryHope": "Aba Ginoong Maria — para sa pag-asa",
+    "hailMaryCharity": "Aba Ginoong Maria — para sa pag-ibig",
+    "gloryBe": "Luwalhati",
+    "announceMystery": "Ipahayag ang misteryo",
+    "decadeMystery": "Ika-{n} misteryo",
+    "fruit": "Bunga ng misteryo",
+    "fatima": "Dasal ng Fatima",
+    "hailHolyQueen": "Aba Po Santa Mariang Hari",
+    "rosaryClosing": "Dasal ng Rosaryo",
+    "eternalFather": "Amang walang hanggan",
+    "sorrowfulPassion": "Alang-alang sa Kanyang mahal na Passion",
+    "holyGod": "Diyos na banal",
+    "chapletClosing": "Pangwakas na dasal",
+    "decade": "Ika-{n} misteryo"
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Mga Misteryo ng Tuwa",
+      "0": { "name": "Ang Pagbati ng Anghel", "fruit": "Kapakumbabaan" },
+      "1": { "name": "Ang Pagdalaw kay Santa Isabel", "fruit": "Pag-ibig sa kapwa" },
+      "2": { "name": "Ang Pagsilang ni Hesus", "fruit": "Karukhaan ng espiritu" },
+      "3": { "name": "Ang Paghahain sa Templo", "fruit": "Pagsunod" },
+      "4": { "name": "Ang Pagkakita kay Hesus sa Templo", "fruit": "Tuwa sa paghahanap kay Hesus" }
+    },
+    "luminous": {
+      "name": "Mga Misteryo ng Liwanag",
+      "0": { "name": "Ang Binyag ni Hesus sa Ilog Jordan", "fruit": "Pagbubukas sa Espiritu Santo" },
+      "1": { "name": "Ang Kasalan sa Cana", "fruit": "Kay Hesus sa pamamagitan ni Maria" },
+      "2": { "name": "Ang Pagpapahayag ng Kaharian ng Diyos", "fruit": "Pagsisisi at pagtitiwala sa Diyos" },
+      "3": { "name": "Ang Pagbabagong-anyo", "fruit": "Pagnanais ng kabanalan" },
+      "4": { "name": "Ang Pagtatatag ng Eukaristiya", "fruit": "Pagsamba" }
+    },
+    "sorrowful": {
+      "name": "Mga Misteryo ng Hapis",
+      "0": { "name": "Ang Pananalangin ni Hesus sa Halamanan", "fruit": "Pagsisisi" },
+      "1": { "name": "Ang Paghahagupit", "fruit": "Kalinisang-puri" },
+      "2": { "name": "Ang Pagpuputong ng Tinik", "fruit": "Lakás ng loob" },
+      "3": { "name": "Ang Pagpapasan ng Krus", "fruit": "Pagtitiis" },
+      "4": { "name": "Ang Pagpapako at Pagkamatay ni Hesus", "fruit": "Pagtitiyaga" }
+    },
+    "glorious": {
+      "name": "Mga Misteryo ng Luwalhati",
+      "0": { "name": "Ang Muling Pagkabuhay", "fruit": "Pananampalataya" },
+      "1": { "name": "Ang Pag-akyat sa Langit", "fruit": "Pag-asa" },
+      "2": { "name": "Ang Pagbaba ng Espiritu Santo", "fruit": "Pag-ibig sa Diyos" },
+      "3": { "name": "Ang Pag-aakyat kay Maria sa Langit", "fruit": "Biyaya ng mabuting kamatayan" },
+      "4": { "name": "Ang Pagpuputong kay Maria", "fruit": "Pagtitiwala sa pamamagitan ni Maria" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Tanda ng Krus",
+      "text": "Sa ngalan ng Ama, at ng Anak, at ng Espiritu Santo. Amen."
+    },
+    "our-father": {
+      "title": "Ama Namin",
+      "text": "Ama namin, sumasalangit Ka.\nSambahin ang ngalan Mo.\nMapasaamin ang kaharian Mo.\nSundin ang loob Mo, dito sa lupa para nang sa langit.\nBigyan Mo kami ngayon ng aming kakanin sa araw-araw.\nAt patawarin Mo kami sa aming mga sala,\npara nang pagpapatawad namin sa nagkakasala sa amin.\nAt huwag Mo kaming ipahintulot sa tukso,\nat iadya Mo kami sa lahat ng masama. Amen."
+    },
+    "hail-mary": {
+      "title": "Aba Ginoong Maria",
+      "text": "Aba Ginoong Maria, napupuno ka ng grasya, ang Panginoong Diyos ay sumasaiyo.\nBukod kang pinagpala sa babaeng lahat,\nat pinagpala naman ang iyong Anak na si Hesus.\nSanta Maria, Ina ng Diyos,\nipanalangin mo kaming makasalanan,\nngayon at kung kami ay mamamatay. Amen."
+    },
+    "glory-be": {
+      "title": "Luwalhati",
+      "text": "Luwalhati sa Ama, at sa Anak, at sa Espiritu Santo.\nKapara noong unang-una, ngayon at magpakailanman,\nat magpasawalang hanggan. Amen."
+    }
+  }
+}

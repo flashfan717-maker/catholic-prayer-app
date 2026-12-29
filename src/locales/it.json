@@ -1,0 +1,159 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Preghiera cattolica",
+    "skip": "Vai al contenuto",
+    "language": "Lingua",
+    "settings": "Impostazioni",
+    "primaryNav": "Principale",
+    "navHome": "Home",
+    "navPrayers": "Preghiere",
+    "navRosary": "Rosario",
+    "navChaplet": "Coroncina",
+    "navFavorites": "Preferiti",
+    "homeTitle": "Pregare con il cuore in pace",
+    "homeLede": "Preghiere cattoliche tradizionali, il Rosario e la Coroncina della Divina Misericordia, nella lingua che scegli.",
+    "prayRosary": "Pregare il Rosario",
+    "browsePrayers": "Sfoglia le preghiere",
+    "today": "Oggi",
+    "todayMystery": "La Chiesa prega tradizionalmente questi misteri oggi.",
+    "startTodaysRosary": "Iniziare il Rosario di oggi",
+    "basicPrayers": "Preghiere di base",
+    "seeAll": "Vedi tutto",
+    "prayerLibrary": "Biblioteca di preghiere",
+    "prayerLibraryLede": "Cerca, salva i preferiti e prega nella tua lingua.",
+    "searchPlaceholder": "Cerca preghiere",
+    "categories": "Categorie",
+    "allCategories": "Tutte",
+    "noResults": "Nessuna preghiera corrisponde a questa ricerca.",
+    "prayerMissing": "Preghiera non trovata.",
+    "backToLibrary": "Torna alla biblioteca",
+    "addFavorite": "Aggiungi ai preferiti",
+    "removeFavorite": "Rimuovi dai preferiti",
+    "fallbackNote": "Questa preghiera è mostrata in inglese perché non è ancora incluso un testo approvato dalla Chiesa nella lingua scelta.",
+    "favorites": "Preferiti",
+    "favoritesLede": "Preghiere salvate per ritrovarle subito.",
+    "favoritesEmpty": "Nessun preferito. Apri una preghiera e tocca la stella.",
+    "settingsLede": "Lingua, dimensione del testo e aspetto restano su questo dispositivo.",
+    "textSize": "Dimensione del testo",
+    "appearance": "Aspetto",
+    "theme": { "light": "Chiaro", "dark": "Scuro", "system": "Sistema" },
+    "rosaryTitle": "Santo Rosario",
+    "rosaryLede": "Scegli i misteri e procedi grano dopo grano. I misteri del giorno sono suggeriti.",
+    "chapletTitle": "Coroncina della Divina Misericordia",
+    "chapletLede": "Prega la coroncina sui grani del rosario, un passo alla volta.",
+    "suggestedToday": "Suggerito per {day}",
+    "chooseMysteries": "Misteri",
+    "stepOf": "Passo {current} di {total}",
+    "previous": "Indietro",
+    "next": "Avanti",
+    "finish": "Termina"
+  },
+  "categories": {
+    "basic": "Preghiere di base",
+    "marian": "Preghiere mariane",
+    "daily": "Preghiere quotidiane",
+    "night": "Preghiera della sera"
+  },
+  "weekdays": ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"],
+  "guides": {
+    "signOfTheCross": "Segno della Croce",
+    "apostlesCreed": "Credo apostolico",
+    "ourFather": "Padre nostro",
+    "hailMary": "Ave, o Maria",
+    "hailMaryFaith": "Ave, o Maria — per la fede",
+    "hailMaryHope": "Ave, o Maria — per la speranza",
+    "hailMaryCharity": "Ave, o Maria — per la carità",
+    "gloryBe": "Gloria al Padre",
+    "announceMystery": "Annunciare il mistero",
+    "decadeMystery": "{n}° mistero",
+    "fruit": "Frutto del mistero",
+    "fatima": "Preghiera di Fatima",
+    "hailHolyQueen": "Salve, Regina",
+    "rosaryClosing": "Preghiera del Rosario",
+    "rosaryClosingText": "V. Prega per noi, santa Madre di Dio.\nR. Affinché siamo fatti degni delle promesse di Cristo.\n\nPreghiamo. O Dio, il tuo unico Figlio ci ha acquistato con la sua vita, morte e risurrezione i beni della salvezza eterna: concedi a noi, che veneriamo questi misteri del santo Rosario della Vergine Maria, di imitare ciò che essi contengono e di ottenere ciò che promettono. Per Cristo nostro Signore. Amen.",
+    "eternalFather": "Eterno Padre",
+    "sorrowfulPassion": "Per la sua dolorosa Passione",
+    "holyGod": "Santo Dio",
+    "chapletClosing": "Preghiera finale",
+    "decade": "Decina {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Eterno Padre, io ti offro il Corpo e il Sangue, l’Anima e la Divinità del tuo dilettissimo Figlio e Signore nostro Gesù Cristo, in espiazione dei nostri peccati e di quelli del mondo intero.",
+    "sorrowfulPassion": "Per la sua dolorosa Passione, abbi misericordia di noi e del mondo intero.",
+    "holyGod": "Santo Dio, Santo Forte, Santo Immortale, abbi pietà di noi e del mondo intero.",
+    "closing": "Dio eterno, in cui la misericordia è infinita e il tesoro della compassione inesauribile, volgi a noi il tuo sguardo di bontà e aumenta in noi la tua misericordia, affinché nei momenti difficili non ci scoraggiamo e non ci perdiamo d’animo, ma con grande fiducia ci sottomettiamo alla tua santa volontà, che è l’Amore e la Misericordia stessa. Amen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Misteri gaudiosi",
+      "0": { "name": "L’Annunciazione", "fruit": "L’umiltà" },
+      "1": { "name": "La Visitazione", "fruit": "L’amore del prossimo" },
+      "2": { "name": "La Natività", "fruit": "La povertà di spirito" },
+      "3": { "name": "La Presentazione al Tempio", "fruit": "L’obbedienza" },
+      "4": { "name": "Il ritrovamento di Gesù nel Tempio", "fruit": "La gioia di trovare Gesù" }
+    },
+    "luminous": {
+      "name": "Misteri luminosi",
+      "0": { "name": "Il Battesimo di Gesù nel Giordano", "fruit": "L’apertura allo Spirito Santo" },
+      "1": { "name": "Le nozze di Cana", "fruit": "A Gesù per Maria" },
+      "2": { "name": "L’annuncio del Regno di Dio", "fruit": "La conversione e la fiducia in Dio" },
+      "3": { "name": "La Trasfigurazione", "fruit": "Il desiderio di santità" },
+      "4": { "name": "L’istituzione dell’Eucaristia", "fruit": "L’adorazione" }
+    },
+    "sorrowful": {
+      "name": "Misteri dolorosi",
+      "0": { "name": "L’agonia di Gesù nell’orto", "fruit": "La contrizione" },
+      "1": { "name": "La flagellazione", "fruit": "La purezza" },
+      "2": { "name": "L’incoronazione di spine", "fruit": "Il coraggio morale" },
+      "3": { "name": "Gesù sale al Calvario", "fruit": "La pazienza" },
+      "4": { "name": "La crocifissione e morte di Gesù", "fruit": "La perseveranza" }
+    },
+    "glorious": {
+      "name": "Misteri gloriosi",
+      "0": { "name": "La Risurrezione", "fruit": "La fede" },
+      "1": { "name": "L’Ascensione", "fruit": "La speranza" },
+      "2": { "name": "La discesa dello Spirito Santo", "fruit": "L’amore di Dio" },
+      "3": { "name": "L’Assunzione di Maria", "fruit": "La grazia di una buona morte" },
+      "4": { "name": "L’incoronazione di Maria", "fruit": "La fiducia nell’intercessione di Maria" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Segno della Croce",
+      "text": "Nel nome del Padre e del Figlio e dello Spirito Santo. Amen."
+    },
+    "our-father": {
+      "title": "Padre nostro",
+      "text": "Padre nostro che sei nei cieli,\nsia santificato il tuo nome,\nvenga il tuo regno,\nsia fatta la tua volontà, come in cielo così in terra.\nDacci oggi il nostro pane quotidiano,\ne rimetti a noi i nostri debiti\ncome anche noi li rimettiamo ai nostri debitori,\ne non abbandonarci alla tentazione,\nma liberaci dal male. Amen."
+    },
+    "hail-mary": {
+      "title": "Ave, o Maria",
+      "text": "Ave, o Maria, piena di grazia, il Signore è con te.\nTu sei benedetta fra le donne\ne benedetto è il frutto del tuo seno, Gesù.\nSanta Maria, Madre di Dio,\nprega per noi peccatori,\nadesso e nell’ora della nostra morte. Amen."
+    },
+    "glory-be": {
+      "title": "Gloria al Padre",
+      "text": "Gloria al Padre e al Figlio e allo Spirito Santo.\nCome era nel principio, ora e sempre,\nnei secoli dei secoli. Amen."
+    },
+    "apostles-creed": {
+      "title": "Credo apostolico",
+      "text": "Io credo in Dio, Padre onnipotente, creatore del cielo e della terra; e in Gesù Cristo, suo unico Figlio, nostro Signore, il quale fu concepito di Spirito Santo, nacque da Maria Vergine, patì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto; discese agli inferi; il terzo giorno risuscitò da morte; salì al cielo, siede alla destra di Dio Padre onnipotente; di là verrà a giudicare i vivi e i morti.\n\nCredo nello Spirito Santo, la santa Chiesa cattolica, la comunione dei santi, la remissione dei peccati, la risurrezione della carne, la vita eterna. Amen."
+    },
+    "hail-holy-queen": {
+      "title": "Salve, Regina",
+      "text": "Salve, Regina, madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva; a te sospiriamo, gementi e piangenti in questa valle di lacrime. Orsù dunque, avvocata nostra, rivolgi a noi gli occhi tuoi misericordiosi. E mostraci, dopo questo esilio, Gesù, il frutto benedetto del tuo seno. O clemente, o pia, o dolce Vergine Maria."
+    },
+    "fatima": {
+      "title": "Preghiera di Fatima",
+      "text": "Gesù mio, perdona le nostre colpe, preservaci dal fuoco dell’inferno, porta in cielo tutte le anime, specialmente le più bisognose della tua misericordia."
+    },
+    "guardian-angel": {
+      "title": "Angelo di Dio",
+      "text": "Angelo di Dio, che sei il mio custode,\nillumina, custodisci, reggi e governa me,\nche ti fui affidato dalla pietà celeste. Amen."
+    },
+    "eternal-rest": {
+      "title": "L’eterno riposo",
+      "text": "L’eterno riposo dona loro, o Signore, e splenda ad essi la luce perpetua. Riposino in pace. Amen."
+    }
+  }
+}

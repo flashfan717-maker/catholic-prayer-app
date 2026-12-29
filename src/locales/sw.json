@@ -1,0 +1,144 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Sala ya Kikatoliki",
+    "skip": "Ruka hadi maudhui",
+    "language": "Lugha",
+    "settings": "Mipangilio",
+    "primaryNav": "Msingi",
+    "navHome": "Nyumbani",
+    "navPrayers": "Sala",
+    "navRosary": "Rozari",
+    "navChaplet": "Huruma",
+    "navFavorites": "Vipendwa",
+    "homeTitle": "Sali kwa moyo mtulivu",
+    "homeLede": "Sala za jadi za Kikatoliki, Rozari, na Taji la Huruma ya Kimungu — kwa lugha unayochagua.",
+    "prayRosary": "Sali Rozari",
+    "browsePrayers": "Tazama sala",
+    "today": "Leo",
+    "todayMystery": "Kanisa kwa jadi husali mafumbo haya leo.",
+    "startTodaysRosary": "Anza Rozari ya leo",
+    "basicPrayers": "Sala za msingi",
+    "seeAll": "Ona zote",
+    "prayerLibrary": "Maktaba ya sala",
+    "prayerLibraryLede": "Tafuta, hifadhi vipendwa, na usali kwa lugha yako.",
+    "searchPlaceholder": "Tafuta sala",
+    "categories": "Makundi",
+    "allCategories": "Zote",
+    "noResults": "Hakuna sala inayolingana na utafutaji huo.",
+    "prayerMissing": "Sala hiyo haikupatikana.",
+    "backToLibrary": "Rudi kwenye maktaba",
+    "addFavorite": "Ongeza kwenye vipendwa",
+    "removeFavorite": "Ondoa kwenye vipendwa",
+    "fallbackNote": "Sala hii inaonyeshwa kwa Kiingereza kwa sababu maandishi yanayotumiwa na Kanisa katika lugha uliyochagua bado hayajajumuishwa.",
+    "favorites": "Vipendwa",
+    "favoritesLede": "Sala ulizohifadhi ili uzirudie kwa urahisi.",
+    "favoritesEmpty": "Bado hakuna vipendwa. Fungua sala na uguse nyota.",
+    "settingsLede": "Lugha, ukubwa wa maandishi na mwonekano hubaki kwenye kifaa hiki.",
+    "textSize": "Ukubwa wa maandishi",
+    "appearance": "Mwonekano",
+    "theme": { "light": "Mwanga", "dark": "Giza", "system": "Mfumo" },
+    "rosaryTitle": "Rozari Takatifu",
+    "rosaryLede": "Chagua mafumbo, kisha endelea shanga baada ya shanga. Mafumbo ya siku yanapendekezwa.",
+    "chapletTitle": "Taji la Huruma ya Kimungu",
+    "chapletLede": "Sali taji la huruma kwenye shanga za rozari, hatua moja baada ya nyingine.",
+    "suggestedToday": "Imependekezwa kwa {day}",
+    "chooseMysteries": "Mafumbo",
+    "stepOf": "Hatua {current} kati ya {total}",
+    "previous": "Iliyotangulia",
+    "next": "Ifuatayo",
+    "finish": "Maliza"
+  },
+  "categories": {
+    "basic": "Sala za msingi",
+    "marian": "Sala kwa Maria",
+    "daily": "Sala za kila siku",
+    "night": "Sala ya usiku"
+  },
+  "weekdays": ["Jumapili", "Jumatatu", "Jumanne", "Jumatano", "Alhamisi", "Ijumaa", "Jumamosi"],
+  "guides": {
+    "signOfTheCross": "Ishara ya Msalaba",
+    "apostlesCreed": "Nasadiki",
+    "ourFather": "Baba Yetu",
+    "hailMary": "Salamu Maria",
+    "hailMaryFaith": "Salamu Maria — kwa imani",
+    "hailMaryHope": "Salamu Maria — kwa tumaini",
+    "hailMaryCharity": "Salamu Maria — kwa upendo",
+    "gloryBe": "Atukuzwe Baba",
+    "announceMystery": "Tangaza fumbo",
+    "decadeMystery": "Fumbo la {n}",
+    "fruit": "Tunda la fumbo",
+    "fatima": "Sala ya Fatima",
+    "hailHolyQueen": "Salamu Malkia Mtakatifu",
+    "rosaryClosing": "Sala ya kumalizia Rozari",
+    "eternalFather": "Baba wa milele",
+    "sorrowfulPassion": "Kwa ajili ya mateso yake",
+    "holyGod": "Mungu Mtakatifu",
+    "chapletClosing": "Sala ya mwisho",
+    "decade": "Funguo {n}"
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Mafumbo ya Furaha",
+      "0": { "name": "Malaika kumtangazia Maria", "fruit": "Unyenyekevu" },
+      "1": { "name": "Maria kumtembelea Elizabeti", "fruit": "Upendo kwa jirani" },
+      "2": { "name": "Kuzaliwa kwa Yesu", "fruit": "Umaskini wa roho" },
+      "3": { "name": "Yesu kutolewa hekaluni", "fruit": "Utii" },
+      "4": { "name": "Yesu kupatikana hekaluni", "fruit": "Furaha ya kumpata Yesu" }
+    },
+    "luminous": {
+      "name": "Mafumbo ya Nuru",
+      "0": { "name": "Ubatizo wa Yesu katika Yordani", "fruit": "Kujifungua kwa Roho Mtakatifu" },
+      "1": { "name": "Arusi ya Kana", "fruit": "Kwa Yesu kupitia Maria" },
+      "2": { "name": "Kutangaza Ufalme wa Mungu", "fruit": "Toba na kumtumaini Mungu" },
+      "3": { "name": "Kugeuka sura", "fruit": "Tamaa ya utakatifu" },
+      "4": { "name": "Kuanzisha Ekaristi", "fruit": "Ibada" }
+    },
+    "sorrowful": {
+      "name": "Mafumbo ya Uchungu",
+      "0": { "name": "Yesu kuomba bustanini", "fruit": "Majuto" },
+      "1": { "name": "Yesu kupigwa mijeledi", "fruit": "Usafi" },
+      "2": { "name": "Yesu kuvikwa taji la miiba", "fruit": "Ujasiri wa kimaadili" },
+      "3": { "name": "Yesu kubeba msalaba", "fruit": "Uvumilivu" },
+      "4": { "name": "Yesu kusulubiwa na kufa", "fruit": "Uvumilivu hadi mwisho" }
+    },
+    "glorious": {
+      "name": "Mafumbo ya Utukufu",
+      "0": { "name": "Ufufuko wa Yesu", "fruit": "Imani" },
+      "1": { "name": "Yesu kupaa mbinguni", "fruit": "Tumaini" },
+      "2": { "name": "Kushuka kwa Roho Mtakatifu", "fruit": "Kumpenda Mungu" },
+      "3": { "name": "Maria kuchukuliwa mbinguni", "fruit": "Neema ya kifo chema" },
+      "4": { "name": "Maria kuvikwa taji", "fruit": "Kumtumaini Maria" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Ishara ya Msalaba",
+      "text": "Kwa jina la Baba, na la Mwana, na la Roho Mtakatifu. Amina."
+    },
+    "our-father": {
+      "title": "Baba Yetu",
+      "text": "Baba yetu uliye mbinguni,\njina lako litukuzwe;\nufalme wako ufike;\nutakalo lifanyike duniani kama mbinguni.\nUtupe leo mkate wetu wa kila siku;\nutusamehe makosa yetu,\nkama tunavyowasamehe wanaotukosea sisi;\nusitutie katika kishawishi,\nlakini utuopoe maovuni. Amina."
+    },
+    "hail-mary": {
+      "title": "Salamu Maria",
+      "text": "Salamu Maria, umejaa neema, Bwana yu nawe.\nUmebarikiwa kuliko wanawake wote,\nna Yesu, mzao wa tumbo lako, amebarikiwa.\nMaria Mtakatifu, Mama wa Mungu,\nutuombee sisi wakosefu,\nsasa na saa ya kufa kwetu. Amina."
+    },
+    "glory-be": {
+      "title": "Atukuzwe Baba",
+      "text": "Atukuzwe Baba, na Mwana, na Roho Mtakatifu;\nkama mwanzo, na sasa, na siku zote, na milele. Amina."
+    },
+    "apostles-creed": {
+      "title": "Nasadiki",
+      "text": "Nasadiki kwa Mungu, Baba mwenyezi, Muumba wa mbingu na dunia, na kwa Yesu Kristo, Mwanawe pekee, Bwana wetu, aliyetungwa mimba kwa uwezo wa Roho Mtakatifu, akazaliwa na Bikira Maria, akateswa chini ya Pontio Pilato, akasulubiwa, akafa, akazikwa; akashuka kuzimu; siku ya tatu akafufuka kutoka kwa wafu; akapaa mbinguni, ameketi kuume kwa Mungu Baba mwenyezi; toka huko atakuja kuwahukumu wazima na wafu.\n\nNasadiki kwa Roho Mtakatifu, Kanisa takatifu katoliki, ushirika wa watakatifu, maondoleo ya dhambi, ufufuko wa mwili, na uzima wa milele. Amina."
+    },
+    "hail-holy-queen": {
+      "title": "Salamu Malkia Mtakatifu",
+      "text": "Salamu, Malkia mtakatifu, mama wa huruma, uzima wetu, tulizo letu na matumaini yetu. Tunakulilia, sisi wana wa Eva wenye taabu, tulio uhamishoni; tunakupelekea mioyo yetu, tukiomboleza na kulia katika bonde hili la machozi. Basi, ewe mtetezi mwenye fadhili nyingi, utugeuzie macho yako ya huruma; na baada ya uhamisho wetu huu, utuonyeshe Yesu, mzao mbarikiwa wa tumbo lako. Ewe mwenye huruma, ewe mwenye upendo, ewe Bikira Maria mwenye upole."
+    },
+    "fatima": {
+      "title": "Sala ya Fatima",
+      "text": "Ee Yesu wangu, utusamehe dhambi zetu, utuokoe na moto wa jehanamu; ziongoze roho zote mbinguni, hasa zile zinazohitaji zaidi huruma yako."
+    }
+  }
+}

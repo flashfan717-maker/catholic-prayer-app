@@ -1,0 +1,219 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Prière catholique",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "settings": "Réglages",
+    "primaryNav": "Navigation principale",
+    "navHome": "Accueil",
+    "navPrayers": "Prières",
+    "navRosary": "Rosaire",
+    "navChaplet": "Chapelet",
+    "navFavorites": "Favoris",
+    "homeTitle": "Prier d’un cœur paisible",
+    "homeLede": "Les prières catholiques traditionnelles, le Rosaire et le Chapelet de la Miséricorde divine — dans la langue de votre choix.",
+    "prayRosary": "Prier le Rosaire",
+    "browsePrayers": "Parcourir les prières",
+    "today": "Aujourd’hui",
+    "todayMystery": "L’Église prie traditionnellement ces mystères aujourd’hui.",
+    "startTodaysRosary": "Commencer le Rosaire du jour",
+    "basicPrayers": "Prières de base",
+    "seeAll": "Tout voir",
+    "prayerLibrary": "Bibliothèque de prières",
+    "prayerLibraryLede": "Recherchez, enregistrez vos favoris et priez dans votre langue.",
+    "searchPlaceholder": "Rechercher une prière",
+    "categories": "Catégories",
+    "allCategories": "Toutes",
+    "noResults": "Aucune prière ne correspond à cette recherche.",
+    "prayerMissing": "Cette prière est introuvable.",
+    "backToLibrary": "Retour à la bibliothèque",
+    "addFavorite": "Ajouter aux favoris",
+    "removeFavorite": "Retirer des favoris",
+    "fallbackNote": "Cette prière est affichée en anglais, faute d’un texte approuvé par l’Église dans la langue choisie.",
+    "favorites": "Favoris",
+    "favoritesLede": "Les prières que vous avez enregistrées pour y revenir rapidement.",
+    "favoritesEmpty": "Aucun favori pour l’instant. Ouvrez une prière et touchez l’étoile.",
+    "settingsLede": "La langue, la taille du texte et l’apparence restent sur cet appareil.",
+    "textSize": "Taille du texte",
+    "appearance": "Apparence",
+    "theme": {
+      "light": "Clair",
+      "dark": "Sombre",
+      "system": "Système"
+    },
+    "rosaryTitle": "Saint Rosaire",
+    "rosaryLede": "Choisissez les mystères, puis avancez grain après grain. Les mystères du jour vous sont proposés.",
+    "chapletTitle": "Chapelet de la Miséricorde divine",
+    "chapletLede": "Priez le chapelet sur les grains du rosaire, une étape à la fois.",
+    "suggestedToday": "Proposé pour {day}",
+    "chooseMysteries": "Mystères",
+    "stepOf": "Étape {current} sur {total}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "finish": "Terminer"
+  },
+  "categories": {
+    "basic": "Prières de base",
+    "marian": "Prières mariales",
+    "daily": "Prières quotidiennes",
+    "night": "Prière du soir"
+  },
+  "weekdays": ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"],
+  "guides": {
+    "signOfTheCross": "Signe de la croix",
+    "apostlesCreed": "Symbole des Apôtres",
+    "ourFather": "Notre Père",
+    "hailMary": "Je vous salue, Marie",
+    "hailMaryFaith": "Je vous salue, Marie — pour la foi",
+    "hailMaryHope": "Je vous salue, Marie — pour l’espérance",
+    "hailMaryCharity": "Je vous salue, Marie — pour la charité",
+    "gloryBe": "Gloire au Père",
+    "announceMystery": "Annoncer le mystère",
+    "decadeMystery": "{n}e mystère",
+    "fruit": "Fruit du mystère",
+    "fatima": "Prière de Fatima",
+    "hailHolyQueen": "Salve Regina",
+    "rosaryClosing": "Prière du Rosaire",
+    "rosaryClosingText": "V. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ.\n\nPrions. Seigneur notre Dieu, votre Fils unique, par sa vie, sa mort et sa résurrection, nous a acquis les récompenses de la vie éternelle; accordez-nous, en méditant ces mystères du très saint Rosaire de la bienheureuse Vierge Marie, d’imiter ce qu’ils contiennent et d’obtenir ce qu’ils promettent. Par le Christ, notre Seigneur. Amen.",
+    "eternalFather": "Père éternel",
+    "sorrowfulPassion": "Par sa douloureuse Passion",
+    "holyGod": "Dieu Saint",
+    "chapletClosing": "Prière finale",
+    "decade": "Dizaine {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Père éternel, je t’offre le Corps et le Sang, l’Âme et la Divinité de ton Fils bien-aimé, notre Seigneur Jésus-Christ, en réparation de nos péchés et de ceux du monde entier.",
+    "sorrowfulPassion": "Par sa douloureuse Passion, sois miséricordieux pour nous et pour le monde entier.",
+    "holyGod": "Dieu Saint, Dieu Fort, Dieu Éternel, prends pitié de nous et du monde entier.",
+    "closing": "Dieu éternel, en qui la miséricorde est infinie et le trésor de compassion inépuisable, regarde-nous avec bonté et augmente en nous ta miséricorde, afin que dans les moments difficiles nous ne nous découragions pas et ne perdions pas espoir, mais qu’avec une grande confiance nous nous soumettions à ta sainte volonté, qui est l’Amour et la Miséricorde mêmes. Amen."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Mystères joyeux",
+      "0": { "name": "L’Annonciation", "fruit": "L’humilité" },
+      "1": { "name": "La Visitation", "fruit": "L’amour du prochain" },
+      "2": { "name": "La Nativité", "fruit": "L’esprit de pauvreté" },
+      "3": { "name": "La Présentation de Jésus au Temple", "fruit": "L’obéissance" },
+      "4": { "name": "Le Recouvrement de Jésus au Temple", "fruit": "La joie de trouver Jésus" }
+    },
+    "luminous": {
+      "name": "Mystères lumineux",
+      "0": { "name": "Le Baptême de Jésus au Jourdain", "fruit": "L’ouverture à l’Esprit Saint" },
+      "1": { "name": "Les Noces de Cana", "fruit": "À Jésus par Marie" },
+      "2": { "name": "L’Annonce du Royaume de Dieu", "fruit": "La conversion et la confiance en Dieu" },
+      "3": { "name": "La Transfiguration", "fruit": "Le désir de sainteté" },
+      "4": { "name": "L’Institution de l’Eucharistie", "fruit": "L’adoration" }
+    },
+    "sorrowful": {
+      "name": "Mystères douloureux",
+      "0": { "name": "L’Agonie de Jésus à Gethsémani", "fruit": "La contrition" },
+      "1": { "name": "La Flagellation", "fruit": "La pureté" },
+      "2": { "name": "Le Couronnement d’épines", "fruit": "Le courage moral" },
+      "3": { "name": "Le Portement de la Croix", "fruit": "La patience" },
+      "4": { "name": "La Crucifixion", "fruit": "La persévérance" }
+    },
+    "glorious": {
+      "name": "Mystères glorieux",
+      "0": { "name": "La Résurrection", "fruit": "La foi" },
+      "1": { "name": "L’Ascension", "fruit": "L’espérance" },
+      "2": { "name": "La Pentecôte", "fruit": "L’amour de Dieu" },
+      "3": { "name": "L’Assomption", "fruit": "La grâce d’une bonne mort" },
+      "4": { "name": "Le Couronnement de Marie", "fruit": "La confiance en l’intercession de Marie" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Signe de la croix",
+      "text": "Au nom du Père, et du Fils, et du Saint-Esprit. Amen."
+    },
+    "our-father": {
+      "title": "Notre Père",
+      "text": "Notre Père, qui es aux cieux,\nque ton nom soit sanctifié,\nque ton règne vienne,\nque ta volonté soit faite sur la terre comme au ciel.\nDonne-nous aujourd’hui notre pain de ce jour.\nPardonne-nous nos offenses,\ncomme nous pardonnons aussi à ceux qui nous ont offensés.\nEt ne nous laisse pas entrer en tentation,\nmais délivre-nous du Mal. Amen."
+    },
+    "hail-mary": {
+      "title": "Je vous salue, Marie",
+      "text": "Je vous salue, Marie, pleine de grâce;\nle Seigneur est avec vous.\nVous êtes bénie entre toutes les femmes,\net Jésus, le fruit de vos entrailles, est béni.\nSainte Marie, Mère de Dieu,\npriez pour nous, pauvres pécheurs,\nmaintenant et à l’heure de notre mort. Amen."
+    },
+    "glory-be": {
+      "title": "Gloire au Père",
+      "text": "Gloire au Père, et au Fils, et au Saint-Esprit,\ncomme il était au commencement, maintenant et toujours,\net dans les siècles des siècles. Amen."
+    },
+    "apostles-creed": {
+      "title": "Symbole des Apôtres",
+      "text": "Je crois en Dieu, le Père tout-puissant, Créateur du ciel et de la terre. Et en Jésus Christ, son Fils unique, notre Seigneur, qui a été conçu du Saint-Esprit, est né de la Vierge Marie, a souffert sous Ponce Pilate, a été crucifié, est mort et a été enseveli, est descendu aux enfers, le troisième jour est ressuscité des morts, est monté aux cieux, est assis à la droite de Dieu le Père tout-puissant, d’où il viendra juger les vivants et les morts.\n\nJe crois en l’Esprit Saint, à la sainte Église catholique, à la communion des saints, à la rémission des péchés, à la résurrection de la chair, à la vie éternelle. Amen."
+    },
+    "nicene-creed": {
+      "title": "Symbole de Nicée-Constantinople",
+      "text": "Je crois en un seul Dieu, le Père tout-puissant, créateur du ciel et de la terre, de l’univers visible et invisible.\n\nJe crois en un seul Seigneur, Jésus Christ, le Fils unique de Dieu, né du Père avant tous les siècles : il est Dieu, né de Dieu, lumière, née de la lumière, vrai Dieu, né du vrai Dieu, engendré, non pas créé, consubstantiel au Père; et par lui tout a été fait. Pour nous les hommes, et pour notre salut, il descendit du ciel; par l’Esprit Saint, il a pris chair de la Vierge Marie, et s’est fait homme. Crucifié pour nous sous Ponce Pilate, il souffrit sa passion et fut mis au tombeau. Il ressuscita le troisième jour, conformément aux Écritures, et il monta au ciel; il est assis à la droite du Père. Il reviendra dans la gloire, pour juger les vivants et les morts; et son règne n’aura pas de fin.\n\nJe crois en l’Esprit Saint, qui est Seigneur et qui donne la vie; il procède du Père et du Fils; avec le Père et le Fils, il reçoit même adoration et même gloire; il a parlé par les prophètes.\n\nJe crois en l’Église, une, sainte, catholique et apostolique. Je reconnais un seul baptême pour le pardon des péchés. J’attends la résurrection des morts, et la vie du monde à venir. Amen."
+    },
+    "hail-holy-queen": {
+      "title": "Salve Regina",
+      "text": "Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut! Enfants d’Ève, exilés, nous crions vers vous; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre avocate, tournez vers nous vos regards miséricordieux. Et après cet exil, montrez-nous Jésus, le fruit béni de vos entrailles. Ô clémente, ô miséricordieuse, ô douce Vierge Marie!\n\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ."
+    },
+    "memorare": {
+      "title": "Souvenez-vous",
+      "text": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection, imploré votre assistance ou réclamé votre secours, ait été abandonné.\n\nAnimé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je viens vers vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds.\n\nÔ Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer. Amen."
+    },
+    "angelus": {
+      "title": "Angélus",
+      "text": "V. L’ange du Seigneur apporta l’annonce à Marie,\nR. Et elle conçut du Saint-Esprit.\nJe vous salue, Marie…\n\nV. Voici la servante du Seigneur,\nR. Qu’il me soit fait selon votre parole.\nJe vous salue, Marie…\n\nV. Et le Verbe s’est fait chair,\nR. Et il a habité parmi nous.\nJe vous salue, Marie…\n\nV. Priez pour nous, sainte Mère de Dieu,\nR. Afin que nous soyons rendus dignes des promesses du Christ.\n\nPrions. Que ta grâce, Seigneur, se répande en nos cœurs. Par le message de l’ange, tu nous as fait connaître l’Incarnation de ton Fils bien-aimé; conduis-nous, par sa passion et par sa croix, jusqu’à la gloire de la résurrection. Par le Christ, notre Seigneur. Amen."
+    },
+    "regina-caeli": {
+      "title": "Regina Caeli",
+      "text": "Reine du ciel, réjouis-toi, alleluia.\nCar celui que tu as mérité de porter, alleluia.\nEst ressuscité comme il l’avait dit, alleluia.\nPrie Dieu pour nous, alleluia.\n\nV. Réjouis-toi et sois dans l’allégresse, Vierge Marie, alleluia.\nR. Car le Seigneur est vraiment ressuscité, alleluia.\n\nPrions. Dieu qui, par la résurrection de ton Fils, notre Seigneur Jésus Christ, as bien voulu réjouir le monde, fais, nous t’en prions, que par la Vierge Marie, sa mère, nous arrivions aux joies de la vie éternelle. Par le Christ, notre Seigneur. Amen."
+    },
+    "magnificat": {
+      "title": "Magnificat",
+      "text": "Mon âme exalte le Seigneur,\nexulte mon esprit en Dieu, mon Sauveur!\nIl s’est penché sur son humble servante;\ndésormais, tous les âges me diront bienheureuse.\n\nLe Puissant fit pour moi des merveilles;\nSaint est son nom!\nSon amour s’étend d’âge en âge\nsur ceux qui le craignent.\n\nDéployant la force de son bras,\nil disperse les superbes.\nIl renverse les puissants de leurs trônes,\nil élève les humbles.\nIl comble de biens les affamés,\nrenvoie les riches les mains vides.\n\nIl relève Israël, son serviteur,\nil se souvient de son amour,\nde la promesse faite à nos pères,\nen faveur d’Abraham et de sa race, à jamais.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\ncomme il était au commencement, maintenant et toujours,\net dans les siècles des siècles. Amen."
+    },
+    "fatima": {
+      "title": "Prière de Fatima",
+      "text": "Ô mon Jésus, pardonnez-nous nos péchés, préservez-nous du feu de l’enfer, et conduisez au ciel toutes les âmes, surtout celles qui ont le plus besoin de votre miséricorde. Amen."
+    },
+    "morning-offering": {
+      "title": "Offrande du matin",
+      "text": "Ô Jésus, par le Cœur Immaculé de Marie, je vous offre les prières, les œuvres, les joies et les souffrances de cette journée, pour toutes les intentions de votre Cœur Sacré, en union avec le Saint Sacrifice de la Messe à travers le monde, pour le salut des âmes, la réparation des péchés, la réunion de tous les chrétiens, et en particulier pour les intentions du Saint-Père pour ce mois. Amen."
+    },
+    "guardian-angel": {
+      "title": "Prière à l’ange gardien",
+      "text": "Ange de Dieu, qui es mon gardien,\net à qui j’ai été confié par la Bonté divine,\néclaire-moi, défends-moi,\nconduis-moi et dirige-moi. Amen."
+    },
+    "grace-before-meals": {
+      "title": "Bénédicité",
+      "text": "Bénissez-nous, Seigneur, ainsi que la nourriture que nous allons prendre et qui vient de votre bonté. Par Jésus, le Christ, notre Seigneur. Amen."
+    },
+    "grace-after-meals": {
+      "title": "Action de grâce après le repas",
+      "text": "Nous vous rendons grâce, Dieu tout-puissant, pour tous vos bienfaits, vous qui vivez et régnez pour les siècles des siècles. Amen.\n\nQue les âmes des fidèles défunts, par la miséricorde de Dieu, reposent en paix. Amen."
+    },
+    "act-of-contrition": {
+      "title": "Acte de contrition",
+      "text": "Mon Dieu, j’ai un très grand regret de vous avoir offensé, parce que vous êtes infiniment bon, infiniment aimable, et que le péché vous déplaît. Je prends la ferme résolution, avec le secours de votre sainte grâce, de ne plus vous offenser et de faire pénitence. Amen."
+    },
+    "act-of-faith": {
+      "title": "Acte de foi",
+      "text": "Mon Dieu, je crois fermement toutes les vérités que vous avez révélées et que vous nous enseignez par votre sainte Église, parce que vous ne pouvez ni vous tromper ni nous tromper. Dans cette foi, je veux vivre et mourir. Amen."
+    },
+    "act-of-hope": {
+      "title": "Acte d’espérance",
+      "text": "Mon Dieu, j’espère avec une ferme confiance que vous me donnerez, par les mérites de Jésus-Christ, votre grâce en ce monde et, si j’observe vos commandements, le bonheur éternel dans l’autre, parce que vous l’avez promis et que vous tenez toujours vos promesses. Dans cette espérance, je veux vivre et mourir. Amen."
+    },
+    "act-of-love": {
+      "title": "Acte de charité",
+      "text": "Mon Dieu, je vous aime de tout mon cœur et plus que tout, parce que vous êtes le souverain bien; et j’aime mon prochain comme moi-même pour l’amour de vous. Dans cet amour, je veux vivre et mourir. Amen."
+    },
+    "saint-michael": {
+      "title": "Prière à saint Michel Archange",
+      "text": "Saint Michel Archange, défendez-nous dans le combat; soyez notre secours contre la malice et les embûches du démon. Que Dieu exerce sur lui son empire, nous vous en supplions. Et vous, Prince de la Milice céleste, par la puissance divine, repoussez en enfer Satan et les autres esprits mauvais qui rôdent dans le monde pour la perte des âmes. Amen."
+    },
+    "night-prayer": {
+      "title": "Prière du soir",
+      "text": "Visitez, nous vous en prions, Seigneur, cette demeure, et éloignez-en toutes les embûches de l’ennemi; que vos saints anges y habitent pour nous garder dans la paix, et que votre bénédiction demeure toujours sur nous. Par le Christ, notre Seigneur. Amen.\n\nEntre tes mains, Seigneur, je remets mon esprit. Tu m’as racheté, Seigneur, Dieu de vérité."
+    },
+    "eternal-rest": {
+      "title": "Repos éternel",
+      "text": "Donne-leur, Seigneur, le repos éternel, et que brille sur eux la lumière sans déclin. Qu’ils reposent en paix. Amen."
+    }
+  }
+}

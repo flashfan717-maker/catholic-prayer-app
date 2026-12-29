@@ -1,0 +1,259 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Oración católica",
+    "skip": "Saltar al contenido",
+    "language": "Idioma",
+    "settings": "Ajustes",
+    "primaryNav": "Principal",
+    "navHome": "Inicio",
+    "navPrayers": "Oraciones",
+    "navRosary": "Rosario",
+    "navChaplet": "Coronilla",
+    "navFavorites": "Favoritos",
+    "homeTitle": "Rezar con el corazón en paz",
+    "homeLede": "Oraciones católicas tradicionales, el Rosario y la Coronilla de la Divina Misericordia, en el idioma que elijas.",
+    "prayRosary": "Rezar el Rosario",
+    "browsePrayers": "Ver oraciones",
+    "today": "Hoy",
+    "todayMystery": "La Iglesia reza tradicionalmente estos misterios hoy.",
+    "startTodaysRosary": "Comenzar el Rosario de hoy",
+    "basicPrayers": "Oraciones básicas",
+    "seeAll": "Ver todo",
+    "prayerLibrary": "Biblioteca de oraciones",
+    "prayerLibraryLede": "Busca, guarda favoritos y reza en tu idioma.",
+    "searchPlaceholder": "Buscar oraciones",
+    "categories": "Categorías",
+    "allCategories": "Todas",
+    "noResults": "Ninguna oración coincide con esa búsqueda.",
+    "prayerMissing": "No se encontró esa oración.",
+    "backToLibrary": "Volver a la biblioteca",
+    "addFavorite": "Añadir a favoritos",
+    "removeFavorite": "Quitar de favoritos",
+    "fallbackNote": "Esta oración se muestra en inglés porque aún no hay un texto aprobado por la Iglesia en el idioma elegido.",
+    "favorites": "Favoritos",
+    "favoritesLede": "Oraciones que has guardado para volver a ellas.",
+    "favoritesEmpty": "Aún no hay favoritos. Abre una oración y toca la estrella.",
+    "settingsLede": "El idioma, el tamaño del texto y la apariencia se guardan en este dispositivo.",
+    "textSize": "Tamaño del texto",
+    "appearance": "Apariencia",
+    "theme": {
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "rosaryTitle": "Santo Rosario",
+    "rosaryLede": "Elige los misterios y avanza cuenta a cuenta. Se sugieren los misterios del día.",
+    "chapletTitle": "Coronilla de la Divina Misericordia",
+    "chapletLede": "Reza la coronilla en las cuentas del rosario, un paso cada vez.",
+    "suggestedToday": "Sugerido para el {day}",
+    "chooseMysteries": "Misterios",
+    "stepOf": "Paso {current} de {total}",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "finish": "Terminar"
+  },
+  "categories": {
+    "basic": "Oraciones básicas",
+    "marian": "Oraciones marianas",
+    "daily": "Oraciones diarias",
+    "night": "Oración de la noche"
+  },
+  "weekdays": [
+    "domingo",
+    "lunes",
+    "martes",
+    "miércoles",
+    "jueves",
+    "viernes",
+    "sábado"
+  ],
+  "guides": {
+    "signOfTheCross": "Señal de la Cruz",
+    "apostlesCreed": "Credo de los Apóstoles",
+    "ourFather": "Padre nuestro",
+    "hailMary": "Dios te salve, María",
+    "hailMaryFaith": "Dios te salve, María — por la fe",
+    "hailMaryHope": "Dios te salve, María — por la esperanza",
+    "hailMaryCharity": "Dios te salve, María — por la caridad",
+    "gloryBe": "Gloria",
+    "announceMystery": "Anunciar el misterio",
+    "decadeMystery": "{n}.º misterio",
+    "fruit": "Fruto del misterio",
+    "fatima": "Oración de Fátima",
+    "hailHolyQueen": "Dios te salve, Reina y Madre",
+    "rosaryClosing": "Oración del Rosario",
+    "rosaryClosingText": "V. Ruega por nosotros, santa Madre de Dios.\nR. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo.\n\nOh Dios, cuyo Hijo unigénito, con su vida, muerte y resurrección, nos alcanzó el premio de la vida eterna: concédenos, te pedimos, que meditando estos misterios del santísimo Rosario de la bienaventurada Virgen María, imitemos lo que contienen y alcancemos lo que prometen. Por el mismo Cristo nuestro Señor. Amén.",
+    "eternalFather": "Padre eterno",
+    "sorrowfulPassion": "Por su dolorosa Pasión",
+    "holyGod": "Santo Dios",
+    "chapletClosing": "Oración final",
+    "decade": "Misterio {n}"
+  },
+  "chaplet": {
+    "eternalFather": "Padre eterno, te ofrezco el Cuerpo y la Sangre, el Alma y la Divinidad de tu amadísimo Hijo, nuestro Señor Jesucristo, en expiación de nuestros pecados y los del mundo entero.",
+    "sorrowfulPassion": "Por su dolorosa Pasión, ten misericordia de nosotros y del mundo entero.",
+    "holyGod": "Santo Dios, Santo Fuerte, Santo Inmortal, ten misericordia de nosotros y del mundo entero.",
+    "closing": "Dios eterno, en quien la misericordia es infinita y el tesoro de compasión inagotable, míranos con bondad y aumenta en nosotros tu misericordia, para que en los momentos difíciles no nos desesperemos ni nos desalentemos, sino que, con gran confianza, nos sometamos a tu santa voluntad, que es el Amor y la Misericordia mismos. Amén."
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Misterios gozosos",
+      "0": {
+        "name": "La Anunciación",
+        "fruit": "La humildad"
+      },
+      "1": {
+        "name": "La Visitación",
+        "fruit": "El amor al prójimo"
+      },
+      "2": {
+        "name": "El Nacimiento de Jesús",
+        "fruit": "La pobreza de espíritu"
+      },
+      "3": {
+        "name": "La Presentación en el Templo",
+        "fruit": "La obediencia"
+      },
+      "4": {
+        "name": "El Niño Jesús perdido y hallado en el Templo",
+        "fruit": "La alegría de encontrar a Jesús"
+      }
+    },
+    "luminous": {
+      "name": "Misterios luminosos",
+      "0": {
+        "name": "El Bautismo de Jesús en el Jordán",
+        "fruit": "La apertura al Espíritu Santo"
+      },
+      "1": {
+        "name": "Las bodas de Caná",
+        "fruit": "A Jesús por María"
+      },
+      "2": {
+        "name": "El anuncio del Reino de Dios",
+        "fruit": "La conversión y la confianza en Dios"
+      },
+      "3": {
+        "name": "La Transfiguración",
+        "fruit": "El deseo de santidad"
+      },
+      "4": {
+        "name": "La institución de la Eucaristía",
+        "fruit": "La adoración"
+      }
+    },
+    "sorrowful": {
+      "name": "Misterios dolorosos",
+      "0": {
+        "name": "La oración de Jesús en el huerto",
+        "fruit": "La contrición"
+      },
+      "1": {
+        "name": "La flagelación",
+        "fruit": "La pureza"
+      },
+      "2": {
+        "name": "La coronación de espinas",
+        "fruit": "El valor moral"
+      },
+      "3": {
+        "name": "Jesús con la cruz a cuestas",
+        "fruit": "La paciencia"
+      },
+      "4": {
+        "name": "La crucifixión y muerte de Jesús",
+        "fruit": "La perseverancia"
+      }
+    },
+    "glorious": {
+      "name": "Misterios gloriosos",
+      "0": {
+        "name": "La Resurrección",
+        "fruit": "La fe"
+      },
+      "1": {
+        "name": "La Ascensión",
+        "fruit": "La esperanza"
+      },
+      "2": {
+        "name": "La venida del Espíritu Santo",
+        "fruit": "El amor de Dios"
+      },
+      "3": {
+        "name": "La Asunción de María",
+        "fruit": "La gracia de una buena muerte"
+      },
+      "4": {
+        "name": "La coronación de María",
+        "fruit": "La confianza en la intercesión de María"
+      }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Señal de la Cruz",
+      "text": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+    },
+    "our-father": {
+      "title": "Padre nuestro",
+      "text": "Padre nuestro, que estás en el cielo,\nsantificado sea tu Nombre;\nvenga a nosotros tu reino;\nhágase tu voluntad en la tierra como en el cielo.\nDanos hoy nuestro pan de cada día;\nperdona nuestras ofensas,\ncomo también nosotros perdonamos a los que nos ofenden;\nno nos dejes caer en la tentación,\ny líbranos del mal. Amén."
+    },
+    "hail-mary": {
+      "title": "Dios te salve, María",
+      "text": "Dios te salve, María, llena eres de gracia;\nel Señor es contigo.\nBendita tú eres entre todas las mujeres,\ny bendito es el fruto de tu vientre, Jesús.\nSanta María, Madre de Dios,\nruega por nosotros, pecadores,\nahora y en la hora de nuestra muerte. Amén."
+    },
+    "glory-be": {
+      "title": "Gloria",
+      "text": "Gloria al Padre, y al Hijo, y al Espíritu Santo.\nComo era en el principio, ahora y siempre,\npor los siglos de los siglos. Amén."
+    },
+    "apostles-creed": {
+      "title": "Credo de los Apóstoles",
+      "text": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos.\n\nCreo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+    },
+    "nicene-creed": {
+      "title": "Credo niceno-constantinopolitano",
+      "text": "Creo en un solo Dios, Padre todopoderoso, Creador del cielo y de la tierra, de todo lo visible y lo invisible.\n\nCreo en un solo Señor, Jesucristo, Hijo único de Dios, nacido del Padre antes de todos los siglos: Dios de Dios, Luz de Luz, Dios verdadero de Dios verdadero, engendrado, no creado, de la misma naturaleza del Padre, por quien todo fue hecho; que por nosotros, los hombres, y por nuestra salvación bajó del cielo, y por obra del Espíritu Santo se encarnó de María, la Virgen, y se hizo hombre; y por nuestra causa fue crucificado en tiempos de Poncio Pilato; padeció y fue sepultado, y resucitó al tercer día, según las Escrituras, y subió al cielo, y está sentado a la derecha del Padre; y de nuevo vendrá con gloria para juzgar a vivos y muertos, y su reino no tendrá fin.\n\nCreo en el Espíritu Santo, Señor y dador de vida, que procede del Padre y del Hijo, que con el Padre y el Hijo recibe una misma adoración y gloria, y que habló por los profetas.\n\nCreo en la Iglesia, que es una, santa, católica y apostólica. Confieso que hay un solo bautismo para el perdón de los pecados. Espero la resurrección de los muertos y la vida del mundo futuro. Amén."
+    },
+    "hail-holy-queen": {
+      "title": "Dios te salve, Reina y Madre",
+      "text": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra, Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!\n\nV. Ruega por nosotros, santa Madre de Dios.\nR. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo."
+    },
+    "memorare": {
+      "title": "Acordaos",
+      "text": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorando vuestra asistencia y reclamando vuestro socorro, haya sido abandonado de Vos.\n\nAnimado por esta confianza, a Vos también acudo, oh Madre, Virgen de las vírgenes, y gimiendo bajo el peso de mis pecados me atrevo a comparecer ante vuestra presencia soberana.\n\nOh Madre de Dios, no desechéis mis súplicas, antes bien escuchadlas y acogedlas benignamente. Amén."
+    },
+    "angelus": {
+      "title": "Ángelus",
+      "text": "V. El ángel del Señor anunció a María,\nR. Y concibió por obra del Espíritu Santo.\nDios te salve, María…\n\nV. He aquí la esclava del Señor,\nR. Hágase en mí según tu palabra.\nDios te salve, María…\n\nV. Y el Verbo se hizo carne,\nR. Y habitó entre nosotros.\nDios te salve, María…\n\nV. Ruega por nosotros, santa Madre de Dios,\nR. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo.\n\nOh Dios, que has querido que tu Palabra se encarnase en el seno de la Virgen María por el anuncio del ángel: concede a cuantos te pedimos que, quienes la creemos verdadera Madre de Dios, seamos ayudados por su intercesión ante ti. Por Jesucristo nuestro Señor. Amén."
+    },
+    "regina-caeli": {
+      "title": "Regina Coeli",
+      "text": "Reina del cielo, alégrate, aleluya.\nPorque el Señor, a quien mereciste llevar, aleluya.\nHa resucitado, según su palabra, aleluya.\nRuega al Señor por nosotros, aleluya.\n\nV. Gózate y alégrate, Virgen María, aleluya.\nR. Porque verdaderamente ha resucitado el Señor, aleluya.\n\nOh Dios, que por la resurrección de tu Hijo, nuestro Señor Jesucristo, te has dignado dar la alegría al mundo, concédenos que por su Madre, la Virgen María, alcancemos el gozo de la vida eterna. Por el mismo Cristo nuestro Señor. Amén."
+    },
+    "fatima": {
+      "title": "Oración de Fátima",
+      "text": "Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia. Amén."
+    },
+    "guardian-angel": {
+      "title": "Ángel de la guarda",
+      "text": "Ángel de mi guarda, dulce compañía,\nno me desampares ni de noche ni de día.\nNo me dejes solo, que me perdería. Amén."
+    },
+    "grace-before-meals": {
+      "title": "Bendición de la mesa",
+      "text": "Bendícenos, Señor, y bendice estos alimentos que vamos a recibir de tu generosidad, por Cristo nuestro Señor. Amén."
+    },
+    "act-of-contrition": {
+      "title": "Acto de contrición",
+      "text": "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser Vos quien sois, Bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido. También me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén."
+    },
+    "saint-michael": {
+      "title": "Oración a San Miguel Arcángel",
+      "text": "San Miguel Arcángel, defiéndenos en la lucha. Sé nuestro amparo contra la perversidad y asechanzas del demonio. Que Dios manifieste sobre él su poder, es nuestra humilde súplica. Y tú, oh Príncipe de la milicia celestial, con el poder que Dios te ha conferido, arroja al infierno a Satanás y a los demás espíritus malignos que vagan por el mundo para la perdición de las almas. Amén."
+    },
+    "eternal-rest": {
+      "title": "Oración por los difuntos",
+      "text": "Dale, Señor, el descanso eterno, y brille para él la luz perpetua. Descanse en paz. Amén."
+    }
+  }
+}

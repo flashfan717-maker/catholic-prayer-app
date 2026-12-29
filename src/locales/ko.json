@@ -1,0 +1,136 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "가톨릭 기도",
+    "skip": "본문으로 건너뛰기",
+    "language": "언어",
+    "settings": "설정",
+    "primaryNav": "주요 메뉴",
+    "navHome": "홈",
+    "navPrayers": "기도",
+    "navRosary": "묵주",
+    "navChaplet": "자비",
+    "navFavorites": "즐겨찾기",
+    "homeTitle": "고요한 마음으로 기도합시다",
+    "homeLede": "전통 가톨릭 기도, 묵주기도, 하느님 자비의 기도를 원하는 언어로 바칠 수 있습니다.",
+    "prayRosary": "묵주기도 바치기",
+    "browsePrayers": "기도문 보기",
+    "today": "오늘",
+    "todayMystery": "교회는 오늘 전통적으로 이 신비를 묵상합니다.",
+    "startTodaysRosary": "오늘의 묵주기도 시작",
+    "basicPrayers": "기본 기도",
+    "seeAll": "모두 보기",
+    "prayerLibrary": "기도 모음",
+    "prayerLibraryLede": "검색하고, 즐겨찾기에 담고, 자신의 언어로 기도하십시오.",
+    "searchPlaceholder": "기도 검색",
+    "categories": "분류",
+    "allCategories": "전체",
+    "noResults": "검색과 맞는 기도가 없습니다.",
+    "prayerMissing": "해당 기도를 찾을 수 없습니다.",
+    "backToLibrary": "기도 모음으로 돌아가기",
+    "addFavorite": "즐겨찾기에 추가",
+    "removeFavorite": "즐겨찾기에서 삭제",
+    "fallbackNote": "선택한 언어의 교회 기도문이 아직 없어 영어로 표시합니다.",
+    "favorites": "즐겨찾기",
+    "favoritesLede": "다시 바치려고 저장한 기도입니다.",
+    "favoritesEmpty": "아직 즐겨찾기가 없습니다. 기도를 열고 별을 누르십시오.",
+    "settingsLede": "언어, 글자 크기, 화면 모드는 이 기기에 저장됩니다.",
+    "textSize": "글자 크기",
+    "appearance": "화면 모드",
+    "theme": { "light": "밝게", "dark": "어둡게", "system": "시스템" },
+    "rosaryTitle": "묵주기도",
+    "rosaryLede": "신비를 고른 뒤 알을 하나씩 넘기십시오. 오늘의 신비가 제안됩니다.",
+    "chapletTitle": "하느님 자비의 기도",
+    "chapletLede": "묵주 알로 하느님 자비의 기도를 한 단계씩 바치십시오.",
+    "suggestedToday": "{day}에 제안됨",
+    "chooseMysteries": "신비",
+    "stepOf": "{total}단계 중 {current}",
+    "previous": "이전",
+    "next": "다음",
+    "finish": "마침"
+  },
+  "categories": {
+    "basic": "기본 기도",
+    "marian": "성모 기도",
+    "daily": "매일 기도",
+    "night": "저녁 기도"
+  },
+  "weekdays": ["주일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"],
+  "guides": {
+    "signOfTheCross": "성호경",
+    "apostlesCreed": "사도신경",
+    "ourFather": "주님의 기도",
+    "hailMary": "성모송",
+    "hailMaryFaith": "성모송 — 믿음을 위하여",
+    "hailMaryHope": "성모송 — 희망을 위하여",
+    "hailMaryCharity": "성모송 — 사랑을 위하여",
+    "gloryBe": "영광송",
+    "announceMystery": "신비 묵상",
+    "decadeMystery": "{n}단",
+    "fruit": "신비의 열매",
+    "fatima": "구원송",
+    "hailHolyQueen": "성모 찬송",
+    "rosaryClosing": "묵주 마침 기도",
+    "eternalFather": "영원하신 아버지",
+    "sorrowfulPassion": "주님의 수난을 보시고",
+    "holyGod": "거룩하신 하느님",
+    "chapletClosing": "마침 기도",
+    "decade": "{n}단"
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "환희의 신비",
+      "0": { "name": "마리아께 잉태를 알리신 예수님", "fruit": "겸손" },
+      "1": { "name": "마리아께서 엘리사벳을 찾아가신 예수님", "fruit": "이웃 사랑" },
+      "2": { "name": "마리아에게서 태어나신 예수님", "fruit": "마음의 가난" },
+      "3": { "name": "성전에 바쳐지신 예수님", "fruit": "순명" },
+      "4": { "name": "성전에서 찾아내신 예수님", "fruit": "예수님을 찾는 기쁨" }
+    },
+    "luminous": {
+      "name": "빛의 신비",
+      "0": { "name": "세례를 받으신 예수님", "fruit": "성령께 마음을 염" },
+      "1": { "name": "카나에서 첫 기적을 일으키신 예수님", "fruit": "마리아를 통하여 예수님께" },
+      "2": { "name": "하느님 나라를 선포하신 예수님", "fruit": "회개와 하느님께 대한 신뢰" },
+      "3": { "name": "거룩하게 변모하신 예수님", "fruit": "거룩함을 향한 열망" },
+      "4": { "name": "성체성사를 세우신 예수님", "fruit": "흠숭" }
+    },
+    "sorrowful": {
+      "name": "고통의 신비",
+      "0": { "name": "겟세마니에서 기도하신 예수님", "fruit": "통회" },
+      "1": { "name": "군사들에게 매맞으신 예수님", "fruit": "정결" },
+      "2": { "name": "가시관 쓰신 예수님", "fruit": "도덕적 용기" },
+      "3": { "name": "십자가를 지신 예수님", "fruit": "인내" },
+      "4": { "name": "십자가에 못 박혀 돌아가신 예수님", "fruit": "인내와 구원" }
+    },
+    "glorious": {
+      "name": "영광의 신비",
+      "0": { "name": "부활하신 예수님", "fruit": "믿음" },
+      "1": { "name": "하늘에 오르신 예수님", "fruit": "희망" },
+      "2": { "name": "성령을 보내신 예수님", "fruit": "하느님 사랑" },
+      "3": { "name": "마리아를 하늘에 불러올리신 예수님", "fruit": "착한 죽음의 은총" },
+      "4": { "name": "마리아께 천상 모후의 관을 씌우신 예수님", "fruit": "마리아의 전구에 대한 신뢰" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "성호경",
+      "text": "성부와 성자와 성령의 이름으로. 아멘."
+    },
+    "our-father": {
+      "title": "주님의 기도",
+      "text": "하늘에 계신 우리 아버지,\n아버지의 이름이 거룩히 빛나시며\n아버지의 나라가 오시며\n아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지소서.\n오늘 저희에게 일용할 양식을 주시고\n저희에게 잘못한 이를 저희가 용서하오니\n저희 죄를 용서하시고\n저희를 유혹에 빠지지 않게 하시고\n악에서 구하소서. 아멘."
+    },
+    "hail-mary": {
+      "title": "성모송",
+      "text": "은총이 가득하신 마리아님, 기뻐하소서.\n주님께서 함께 계시니\n여인 중에 복되시며\n태중의 아들 예수님 또한 복되시나이다.\n천주의 성모 마리아님,\n이제와 저희 죽을 때에\n저희 죄인을 위하여 빌어주소서. 아멘."
+    },
+    "glory-be": {
+      "title": "영광송",
+      "text": "영광이 성부와 성자와 성령께,\n처음과 같이 이제와 항상 영원히. 아멘."
+    },
+    "apostles-creed": {
+      "title": "사도신경",
+      "text": "전능하신 천주 성부 천지의 창조주를 저는 믿나이다. 그 외아들 우리 주 예수 그리스도님, 성령으로 인하여 동정 마리아께 잉태되어 나시고, 본시오 빌라도 통치 아래서 고난을 받으시고, 십자가에 못 박혀 돌아가시고 묻히셨으며, 저승에 가시어 사흗날에 죽은 이들 가운데서 부활하시고, 하늘에 올라 전능하신 천주 성부 오른편에 앉으시며, 그리로부터 산 이와 죽은 이를 심판하러 오시리라 믿나이다.\n\n성령을 믿으며, 거룩하고 보편된 교회와 모든 성인의 통공을 믿으며, 죄의 용서와 육신의 부활을 믿으며, 영원한 삶을 믿나이다. 아멘."
+    }
+  }
+}

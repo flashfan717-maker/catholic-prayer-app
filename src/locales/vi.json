@@ -1,0 +1,136 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "Kinh nguyện Công giáo",
+    "skip": "Chuyển đến nội dung",
+    "language": "Ngôn ngữ",
+    "settings": "Cài đặt",
+    "primaryNav": "Chính",
+    "navHome": "Trang chủ",
+    "navPrayers": "Kinh",
+    "navRosary": "Mân Côi",
+    "navChaplet": "Lòng Thương Xót",
+    "navFavorites": "Yêu thích",
+    "homeTitle": "Cầu nguyện với tâm hồn bình an",
+    "homeLede": "Các kinh Công giáo truyền thống, Kinh Mân Côi và Chuỗi Lòng Thương Xót — bằng ngôn ngữ bạn chọn.",
+    "prayRosary": "Lần hạt Mân Côi",
+    "browsePrayers": "Xem các kinh",
+    "today": "Hôm nay",
+    "todayMystery": "Hội Thánh theo truyền thống lần các mầu nhiệm này hôm nay.",
+    "startTodaysRosary": "Bắt đầu Kinh Mân Côi hôm nay",
+    "basicPrayers": "Các kinh căn bản",
+    "seeAll": "Xem tất cả",
+    "prayerLibrary": "Thư viện kinh nguyện",
+    "prayerLibraryLede": "Tìm kiếm, lưu yêu thích và cầu nguyện bằng ngôn ngữ của bạn.",
+    "searchPlaceholder": "Tìm kinh",
+    "categories": "Danh mục",
+    "allCategories": "Tất cả",
+    "noResults": "Không có kinh nào khớp với tìm kiếm.",
+    "prayerMissing": "Không tìm thấy kinh đó.",
+    "backToLibrary": "Trở lại thư viện",
+    "addFavorite": "Thêm vào yêu thích",
+    "removeFavorite": "Xóa khỏi yêu thích",
+    "fallbackNote": "Kinh này được hiện bằng tiếng Anh vì chưa có bản văn Hội Thánh dùng trong ngôn ngữ đã chọn.",
+    "favorites": "Yêu thích",
+    "favoritesLede": "Những kinh bạn đã lưu để trở lại nhanh.",
+    "favoritesEmpty": "Chưa có mục yêu thích. Mở một kinh và chạm ngôi sao.",
+    "settingsLede": "Ngôn ngữ, cỡ chữ và giao diện được lưu trên thiết bị này.",
+    "textSize": "Cỡ chữ",
+    "appearance": "Giao diện",
+    "theme": { "light": "Sáng", "dark": "Tối", "system": "Hệ thống" },
+    "rosaryTitle": "Kinh Mân Côi",
+    "rosaryLede": "Chọn mầu nhiệm, rồi lần từng hạt. Mầu nhiệm trong ngày được gợi ý.",
+    "chapletTitle": "Chuỗi Lòng Thương Xót",
+    "chapletLede": "Lần chuỗi Lòng Thương Xót trên hạt Mân Côi, từng bước một.",
+    "suggestedToday": "Gợi ý cho {day}",
+    "chooseMysteries": "Mầu nhiệm",
+    "stepOf": "Bước {current} / {total}",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "finish": "Hoàn tất"
+  },
+  "categories": {
+    "basic": "Các kinh căn bản",
+    "marian": "Kinh Đức Mẹ",
+    "daily": "Kinh hằng ngày",
+    "night": "Kinh tối"
+  },
+  "weekdays": ["Chúa nhật", "thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy"],
+  "guides": {
+    "signOfTheCross": "Dấu Thánh Giá",
+    "apostlesCreed": "Kinh Tin Kính",
+    "ourFather": "Kinh Lạy Cha",
+    "hailMary": "Kinh Kính Mừng",
+    "hailMaryFaith": "Kinh Kính Mừng — xin ơn đức tin",
+    "hailMaryHope": "Kinh Kính Mừng — xin ơn đức cậy",
+    "hailMaryCharity": "Kinh Kính Mừng — xin ơn đức mến",
+    "gloryBe": "Kinh Sáng Danh",
+    "announceMystery": "Xướng mầu nhiệm",
+    "decadeMystery": "Mầu nhiệm thứ {n}",
+    "fruit": "Ơn xin của mầu nhiệm",
+    "fatima": "Kinh Fatima",
+    "hailHolyQueen": "Kinh Lạy Nữ Vương",
+    "rosaryClosing": "Kinh kết Mân Côi",
+    "eternalFather": "Lạy Cha Hằng Hữu",
+    "sorrowfulPassion": "Vì cuộc khổ nạn đau thương",
+    "holyGod": "Lạy Thiên Chúa chí thánh",
+    "chapletClosing": "Kinh kết",
+    "decade": "Chục kinh {n}"
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "Năm sự Vui",
+      "0": { "name": "Thiên thần truyền tin cho Đức Bà", "fruit": "Đức khiêm nhường" },
+      "1": { "name": "Đức Bà đi viếng bà thánh Isave", "fruit": "Lòng yêu người" },
+      "2": { "name": "Đức Bà sinh Đức Chúa Giêsu", "fruit": "Lòng khó khăn" },
+      "3": { "name": "Đức Bà dâng Đức Chúa Giêsu trong đền thánh", "fruit": "Đức vâng lời" },
+      "4": { "name": "Đức Bà tìm được Đức Chúa Giêsu trong đền thánh", "fruit": "Vui mừng tìm thấy Chúa Giêsu" }
+    },
+    "luminous": {
+      "name": "Năm sự Sáng",
+      "0": { "name": "Đức Chúa Giêsu chịu phép rửa tại sông Giođan", "fruit": "Mở lòng với Chúa Thánh Thần" },
+      "1": { "name": "Đức Chúa Giêsu làm phép lạ tại tiệc cưới Cana", "fruit": "Đến với Chúa Giêsu nhờ Đức Mẹ" },
+      "2": { "name": "Đức Chúa Giêsu rao giảng Nước Trời", "fruit": "Sám hối và tin tưởng vào Chúa" },
+      "3": { "name": "Đức Chúa Giêsu biến hình trên núi", "fruit": "Ước ao nên thánh" },
+      "4": { "name": "Đức Chúa Giêsu lập bí tích Thánh Thể", "fruit": "Chầu Thánh Thể" }
+    },
+    "sorrowful": {
+      "name": "Năm sự Thương",
+      "0": { "name": "Đức Chúa Giêsu lo buồn đổ mồ hôi máu", "fruit": "Ăn năn tội" },
+      "1": { "name": "Đức Chúa Giêsu chịu đánh đòn", "fruit": "Đức sạch sẽ" },
+      "2": { "name": "Đức Chúa Giêsu chịu đội mão gai", "fruit": "Can đảm luân lý" },
+      "3": { "name": "Đức Chúa Giêsu vác cây thánh giá", "fruit": "Đức nhẫn nhục" },
+      "4": { "name": "Đức Chúa Giêsu chịu chết trên cây thánh giá", "fruit": "Đức bền đỗ" }
+    },
+    "glorious": {
+      "name": "Năm sự Mừng",
+      "0": { "name": "Đức Chúa Giêsu sống lại", "fruit": "Đức tin" },
+      "1": { "name": "Đức Chúa Giêsu lên trời", "fruit": "Đức cậy" },
+      "2": { "name": "Đức Chúa Thánh Thần hiện xuống", "fruit": "Lòng yêu mến Chúa" },
+      "3": { "name": "Đức Chúa Trời cho Đức Bà lên trời", "fruit": "Ơn chết lành" },
+      "4": { "name": "Đức Chúa Trời thưởng Đức Mẹ trên trời", "fruit": "Tin tưởng vào lời chuyển cầu của Đức Mẹ" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "Dấu Thánh Giá",
+      "text": "Nhân danh Cha và Con và Thánh Thần. Amen."
+    },
+    "our-father": {
+      "title": "Kinh Lạy Cha",
+      "text": "Lạy Cha chúng con ở trên trời,\nchúng con nguyện danh Cha cả sáng,\nnước Cha trị đến,\ný Cha thể hiện dưới đất cũng như trên trời.\nXin Cha cho chúng con hôm nay lương thực hằng ngày,\nvà tha nợ chúng con như chúng con cũng tha kẻ có nợ chúng con.\nXin chớ để chúng con sa chước cám dỗ,\nnhưng cứu chúng con cho khỏi sự dữ. Amen."
+    },
+    "hail-mary": {
+      "title": "Kinh Kính Mừng",
+      "text": "Kính mừng Maria đầy ơn phúc, Đức Chúa Trời ở cùng Bà,\nBà có phúc lạ hơn mọi người nữ,\nvà Giêsu con lòng Bà gồm phúc lạ.\nThánh Maria Đức Mẹ Chúa Trời,\ncầu cho chúng con là kẻ có tội,\nkhi nay và trong giờ lâm tử. Amen."
+    },
+    "glory-be": {
+      "title": "Kinh Sáng Danh",
+      "text": "Sáng danh Đức Chúa Cha và Đức Chúa Con, và Đức Chúa Thánh Thần.\nNhư đã có trước vô cùng và bây giờ, và hằng có, và đời đời chẳng cùng. Amen."
+    },
+    "apostles-creed": {
+      "title": "Kinh Tin Kính",
+      "text": "Tôi tin kính Đức Chúa Trời là Cha phép tắc vô cùng dựng nên trời đất. Tôi tin kính Đức Chúa Giêsu Kitô là Con Một Đức Chúa Cha cùng là Chúa chúng tôi; bởi phép Đức Chúa Thánh Thần mà Người xuống thai, sinh bởi bà Maria đồng trinh; chịu nạn đời quan Phongxiô Philatô, chịu đóng đanh trên cây thánh giá, chết và táng xác; xuống ngục tổ tông, ngày thứ ba bởi trong kẻ chết mà sống lại; lên trời ngự bên hữu Đức Chúa Cha phép tắc vô cùng; ngày sau bởi trời lại xuống phán xét kẻ sống và kẻ chết.\n\nTôi tin kính Đức Chúa Thánh Thần. Tôi tin có Hội Thánh hằng có ở khắp thế này, các thánh thông công. Tôi tin phép tha tội. Tôi tin xác loài người ngày sau sống lại. Tôi tin hằng sống vậy. Amen."
+    }
+  }
+}

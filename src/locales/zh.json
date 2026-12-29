@@ -1,0 +1,144 @@
+{
+  "ui": {
+    "appName": "Ora",
+    "appSubtitle": "天主教祈祷",
+    "skip": "跳到内容",
+    "language": "语言",
+    "settings": "设置",
+    "primaryNav": "主导航",
+    "navHome": "首页",
+    "navPrayers": "经文",
+    "navRosary": "玫瑰经",
+    "navChaplet": "慈悲串经",
+    "navFavorites": "收藏",
+    "homeTitle": "以平静的心祈祷",
+    "homeLede": "传统天主教经文、玫瑰经与慈悲串经——可用你选择的语言祈祷。",
+    "prayRosary": "念玫瑰经",
+    "browsePrayers": "浏览经文",
+    "today": "今天",
+    "todayMystery": "教会按传统在今天默想这些奥迹。",
+    "startTodaysRosary": "开始今天的玫瑰经",
+    "basicPrayers": "基本经文",
+    "seeAll": "查看全部",
+    "prayerLibrary": "经文库",
+    "prayerLibraryLede": "搜索、收藏，并用你的语言祈祷。",
+    "searchPlaceholder": "搜索经文",
+    "categories": "分类",
+    "allCategories": "全部",
+    "noResults": "没有符合搜索的经文。",
+    "prayerMissing": "找不到这篇经文。",
+    "backToLibrary": "返回经文库",
+    "addFavorite": "加入收藏",
+    "removeFavorite": "取消收藏",
+    "fallbackNote": "所选语言尚无教会通用经文，因此以英文显示。",
+    "favorites": "收藏",
+    "favoritesLede": "你保存、便于再次祈祷的经文。",
+    "favoritesEmpty": "还没有收藏。打开一篇经文并点按星标。",
+    "settingsLede": "语言、字号与外观保存在本设备上。",
+    "textSize": "字号",
+    "appearance": "外观",
+    "theme": { "light": "浅色", "dark": "深色", "system": "跟随系统" },
+    "rosaryTitle": "玫瑰经",
+    "rosaryLede": "选择奥迹，然后逐珠祈祷。系统会提示当天的奥迹。",
+    "chapletTitle": "慈悲串经",
+    "chapletLede": "用玫瑰念珠一步一步念慈悲串经。",
+    "suggestedToday": "建议于{day}",
+    "chooseMysteries": "奥迹",
+    "stepOf": "第 {current} 步，共 {total} 步",
+    "previous": "上一步",
+    "next": "下一步",
+    "finish": "完成"
+  },
+  "categories": {
+    "basic": "基本经文",
+    "marian": "圣母经文",
+    "daily": "日常经文",
+    "night": "晚祷"
+  },
+  "weekdays": ["主日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"],
+  "guides": {
+    "signOfTheCross": "圣号经",
+    "apostlesCreed": "宗徒信经",
+    "ourFather": "天主经",
+    "hailMary": "圣母经",
+    "hailMaryFaith": "圣母经 — 为信德",
+    "hailMaryHope": "圣母经 — 为望德",
+    "hailMaryCharity": "圣母经 — 为爱德",
+    "gloryBe": "圣三光荣颂",
+    "announceMystery": "宣报奥迹",
+    "decadeMystery": "第{n}端奥迹",
+    "fruit": "奥迹的果实",
+    "fatima": "法蒂玛圣母祷词",
+    "hailHolyQueen": "又圣母经",
+    "rosaryClosing": "玫瑰经结束祷词",
+    "eternalFather": "永生之父",
+    "sorrowfulPassion": "因祂的至悲惨苦难",
+    "holyGod": "圣天主",
+    "chapletClosing": "结束祷词",
+    "decade": "第{n}端"
+  },
+  "mysteries": {
+    "joyful": {
+      "name": "欢喜一端",
+      "0": { "name": "天使向玛利亚报喜", "fruit": "谦逊" },
+      "1": { "name": "圣母往见圣妇依撒伯尔", "fruit": "爱近人" },
+      "2": { "name": "耶稣诞生", "fruit": "神贫" },
+      "3": { "name": "圣母献耶稣于圣殿", "fruit": "服从" },
+      "4": { "name": "耶稣十二龄讲道", "fruit": "寻获耶稣的喜乐" }
+    },
+    "luminous": {
+      "name": "光明一端",
+      "0": { "name": "耶稣在约旦河受洗", "fruit": "向圣神开放" },
+      "1": { "name": "耶稣在加纳婚宴行第一个奇迹", "fruit": "经玛利亚到耶稣" },
+      "2": { "name": "耶稣宣讲天国", "fruit": "悔改并信赖天主" },
+      "3": { "name": "耶稣显圣容", "fruit": "渴望成圣" },
+      "4": { "name": "耶稣建立圣体圣事", "fruit": "朝拜圣体" }
+    },
+    "sorrowful": {
+      "name": "痛苦一端",
+      "0": { "name": "耶稣山园祈祷", "fruit": "痛悔" },
+      "1": { "name": "耶稣受鞭打", "fruit": "洁德" },
+      "2": { "name": "耶稣受茨冠之苦辱", "fruit": "道德勇气" },
+      "3": { "name": "耶稣背十字架上山", "fruit": "忍耐" },
+      "4": { "name": "耶稣被钉死在十字架上", "fruit": "恒心" }
+    },
+    "glorious": {
+      "name": "荣福一端",
+      "0": { "name": "耶稣复活", "fruit": "信德" },
+      "1": { "name": "耶稣升天", "fruit": "望德" },
+      "2": { "name": "圣神降临", "fruit": "爱天主" },
+      "3": { "name": "圣母蒙召升天", "fruit": "善终之恩" },
+      "4": { "name": "天主立圣母为天地之母皇", "fruit": "信赖圣母转祷" }
+    }
+  },
+  "prayers": {
+    "sign-of-the-cross": {
+      "title": "圣号经",
+      "text": "因父、及子、及圣神之名。阿们。"
+    },
+    "our-father": {
+      "title": "天主经",
+      "text": "我们的天父，愿你的名受显扬；愿你的国来临；愿你的旨意奉行在人间，如同在天上。求你今天赏给我们日用的食粮；求你宽恕我们的罪过，如同我们宽恕别人一样；不要让我们陷于诱惑；但救我们免于凶恶。阿们。"
+    },
+    "hail-mary": {
+      "title": "圣母经",
+      "text": "万福玛利亚，你充满圣宠，主与你同在。你在妇女中受赞颂，你的亲子耶稣同受赞颂。天主圣母玛利亚，求你现在和我们临终时，为我们罪人祈求天主。阿们。"
+    },
+    "glory-be": {
+      "title": "圣三光荣颂",
+      "text": "愿光荣归于父、及子、及圣神，起初如何，今日亦然，直到永远。阿们。"
+    },
+    "apostles-creed": {
+      "title": "宗徒信经",
+      "text": "我信全能的天主父，天地万物的创造者。我信父的唯一子，我们的主耶稣基督。我信他因圣神降孕，由童贞玛利亚诞生。我信他在比拉多执政时蒙难，被钉在十字架上，死而安葬。我信他下降阴府，第三日从死者中复活。我信他升了天，坐在全能天主父的右边。我信他要从天降来，审判生者死者。我信圣神。我信圣而公教会，诸圣的相通。我信罪过的赦免。我信肉身的复活。我信永恒的生命。阿们。"
+    },
+    "hail-holy-queen": {
+      "title": "又圣母经",
+      "text": "万福母后，仁慈的母亲，我们的生命，我们的甘饴，我们的希望。厄娃子孙在此尘世向你哀呼，在这涕泣之谷向你叹息哭求。我们的主保，求你回顾，怜视我们，一旦流亡期满，使我们得见你的圣子，万民称颂的耶稣。童贞玛利亚，你是宽仁的、慈悲的、甘饴的。天主圣母，请为我们祈求，使我们堪受基督的恩许。阿们。"
+    },
+    "fatima": {
+      "title": "法蒂玛圣母祷词",
+      "text": "吾主耶稣，请宽恕我们的罪过，救我们免于地狱永火，求你把众人的灵魂，特别是那些需要你怜悯的灵魂领到天国里去。"
+    }
+  }
+}
